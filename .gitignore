@@ -1,0 +1,11 @@
+# The packages of the complete edition, brought by tools/packages.py
+/data/
+/pkg/complete.gp4
+
+# Build outputs: the packages, the binaries, the host renders
+/out/
+__pycache__/
+
+# Local toolchain and the console's fonts, copied for the host renders
+/build/toolchain/
+/build/fonts/
