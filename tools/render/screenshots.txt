@@ -1,0 +1,72 @@
+# Those of the README (tools/screenshots.py).
+start theme=day
+app quran here=1.1
+app mushaf here=no
+news 2
+press right
+app mushaf task=2 done=42
+shot home
+app mushaf here=no
+press square
+shot inside
+start theme=glass
+app quran here=1.1
+news 2
+press r1
+shot phone
+start theme=day
+app quran here=1.1
+app mushaf here=0.9.2
+news 2
+shot day
+start theme=cinema
+app quran here=1.1
+app mushaf here=0.9.2
+news 2
+press right 2
+shot cinema
+start theme=room
+app quran here=1.1
+app mushaf here=0.9.2
+news 2
+shot room
+start theme=paper
+app quran here=1.1
+app mushaf here=0.9.2
+news 2
+press right 1
+shot paper
+start theme=glass
+app quran here=1.1
+app mushaf here=0.9.2
+news 2
+shot glass
+start theme=pixel
+app quran here=1.1
+app mushaf here=0.9.2
+news 2
+shot pixel
+start theme=summit
+app quran here=1.1
+app mushaf here=0.9.2
+news 2
+press right 2
+shot summit
+start theme=poster
+app quran here=1.1
+app mushaf here=0.9.2
+news 2
+press right 1
+shot poster
+start theme=waves
+app quran here=1.1
+app mushaf here=0.9.2
+news 2
+shot waves
+start theme=summit
+app quran here=1.1
+app mushaf here=0.9.2
+news 1
+wait 1200
+update 3
+shot update

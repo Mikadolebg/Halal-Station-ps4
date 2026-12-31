@@ -1,0 +1,127 @@
+# Every other screen, in every theme.
+start theme=day
+app quran here=1.1
+app mushaf here=no
+news 2
+wait 900
+press square
+shot day-inside
+press circle
+press r1
+shot day-companions
+press r1
+shot day-themes
+press r1
+shot day-settings
+start theme=cinema
+app quran here=1.1
+app mushaf here=no
+news 2
+wait 900
+press square
+shot cinema-inside
+press circle
+press r1
+shot cinema-companions
+press r1
+shot cinema-themes
+press r1
+shot cinema-settings
+start theme=room
+app quran here=1.1
+app mushaf here=no
+news 2
+wait 900
+press square
+shot room-inside
+press circle
+press r1
+shot room-companions
+press r1
+shot room-themes
+press r1
+shot room-settings
+start theme=paper
+app quran here=1.1
+app mushaf here=no
+news 2
+wait 900
+press square
+shot paper-inside
+press circle
+press r1
+shot paper-companions
+press r1
+shot paper-themes
+press r1
+shot paper-settings
+start theme=glass
+app quran here=1.1
+app mushaf here=no
+news 2
+wait 900
+press square
+shot glass-inside
+press circle
+press r1
+shot glass-companions
+press r1
+shot glass-themes
+press r1
+shot glass-settings
+start theme=pixel
+app quran here=1.1
+app mushaf here=no
+news 2
+wait 900
+press square
+shot pixel-inside
+press circle
+press r1
+shot pixel-companions
+press r1
+shot pixel-themes
+press r1
+shot pixel-settings
+start theme=summit
+app quran here=1.1
+app mushaf here=no
+news 2
+wait 900
+press square
+shot summit-inside
+press circle
+press r1
+shot summit-companions
+press r1
+shot summit-themes
+press r1
+shot summit-settings
+start theme=poster
+app quran here=1.1
+app mushaf here=no
+news 2
+wait 900
+press square
+shot poster-inside
+press circle
+press r1
+shot poster-companions
+press r1
+shot poster-themes
+press r1
+shot poster-settings
+start theme=waves
+app quran here=1.1
+app mushaf here=no
+news 2
+wait 900
+press square
+shot waves-inside
+press circle
+press r1
+shot waves-companions
+press r1
+shot waves-themes
+press r1
+shot waves-settings

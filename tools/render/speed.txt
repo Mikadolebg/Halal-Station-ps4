@@ -1,0 +1,97 @@
+# What a frame costs, theme by theme.
+start theme=day
+app quran here=1.1
+app mushaf here=no
+news 2
+wait 2500
+bench
+press right
+press left
+press square
+press circle
+wait 900
+now speed-day
+start theme=cinema
+app quran here=1.1
+app mushaf here=no
+news 2
+wait 2500
+bench
+press right
+press left
+press square
+press circle
+wait 900
+now speed-cinema
+start theme=room
+app quran here=1.1
+app mushaf here=no
+news 2
+wait 2500
+bench
+press right
+press left
+press square
+press circle
+wait 900
+now speed-room
+start theme=paper
+app quran here=1.1
+app mushaf here=no
+news 2
+wait 2500
+bench
+press right
+press left
+press square
+press circle
+wait 900
+now speed-paper
+start theme=glass
+app quran here=1.1
+app mushaf here=no
+news 2
+wait 2500
+bench
+press right
+press left
+press square
+press circle
+wait 900
+now speed-glass
+start theme=pixel
+app quran here=1.1
+app mushaf here=no
+news 2
+wait 2500
+bench
+press right
+press left
+press square
+press circle
+wait 900
+now speed-pixel
+start theme=summit
+app quran here=1.1
+app mushaf here=no
+news 2
+wait 2500
+bench
+press right
+press left
+press square
+press circle
+wait 900
+now speed-summit
+start theme=poster
+app quran here=1.1
+app mushaf here=no
+news 2
+wait 2500
+bench
+press right
+press left
+press square
+press circle
+wait 900
+now speed-poster

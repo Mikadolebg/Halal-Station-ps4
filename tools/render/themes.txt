@@ -1,0 +1,82 @@
+# The apps, in every theme.
+start theme=day
+app quran here=1.1
+app mushaf here=no
+news 2
+shot day-1
+press right
+shot day-2
+press right
+shot day-3
+start theme=cinema
+app quran here=1.1
+app mushaf here=no
+news 2
+shot cinema-1
+press right
+shot cinema-2
+press right
+shot cinema-3
+start theme=room
+app quran here=1.1
+app mushaf here=no
+news 2
+shot room-1
+press right
+shot room-2
+press right
+shot room-3
+start theme=paper
+app quran here=1.1
+app mushaf here=no
+news 2
+shot paper-1
+press right
+shot paper-2
+press right
+shot paper-3
+start theme=glass
+app quran here=1.1
+app mushaf here=no
+news 2
+shot glass-1
+press right
+shot glass-2
+press right
+shot glass-3
+start theme=pixel
+app quran here=1.1
+app mushaf here=no
+news 2
+shot pixel-1
+press right
+shot pixel-2
+press right
+shot pixel-3
+start theme=summit
+app quran here=1.1
+app mushaf here=no
+news 2
+shot summit-1
+press right
+shot summit-2
+press right
+shot summit-3
+start theme=poster
+app quran here=1.1
+app mushaf here=no
+news 2
+shot poster-1
+press right
+shot poster-2
+press right
+shot poster-3
+start theme=waves
+app quran here=1.1
+app mushaf here=no
+news 2
+shot waves-1
+press right
+shot waves-2
+press right
+shot waves-3

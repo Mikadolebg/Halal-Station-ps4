@@ -1,0 +1,53 @@
+# Texts that read from the right, long ones, and other scripts.
+start lang=21 theme=day
+app quran here=1.1
+app mushaf here=no
+news 2
+shot arabic-day
+press square
+shot arabic-inside
+press circle
+press options
+shot arabic-settings
+start lang=21 theme=pixel
+app quran here=1.1
+app mushaf here=no
+news 2
+press right
+shot arabic-pixel
+start lang=21 theme=paper
+app quran here=1.1
+app mushaf here=no
+news 2
+shot arabic-paper
+start lang=0 theme=poster
+app quran here=1.1
+app mushaf here=no
+news 2
+press right
+shot japanese-poster
+start lang=0 theme=pixel
+app quran here=1.1
+app mushaf here=no
+news 2
+shot japanese-pixel
+start lang=4 theme=glass
+app quran here=1.1
+app mushaf here=no
+news 2
+press right
+shot german-glass
+press options
+shot german-settings
+start lang=8 theme=paper
+app quran here=1.1
+app mushaf here=no
+news 2
+press right
+shot russian-paper
+start lang=2 theme=room
+app quran here=1.1
+app mushaf here=no
+news 2
+press right
+shot french-room

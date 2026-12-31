@@ -1,0 +1,58 @@
+# Half-way: from an app to the next, into an app, from a theme to another.
+start theme=poster
+app quran here=1.1
+news 2
+wait 2500
+press right
+wait 100
+now move-poster
+start theme=pixel
+app quran here=1.1
+news 2
+wait 2500
+press right
+wait 60
+now move-pixel
+start theme=summit
+app quran here=1.1
+news 2
+wait 2500
+press right
+wait 130
+now move-summit
+start theme=day
+app quran here=1.1
+news 2
+wait 2500
+press square
+wait 100
+now move-inside
+press circle
+wait 900
+press right
+wait 40
+now move-day
+press r1
+press r1
+wait 900
+press right 2
+wait 170
+now move-theme
+wait 2000
+press right 3
+wait 150
+now move-theme-2
+start theme=paper
+app quran here=1.1
+news 2
+wait 2500
+press down
+wait 60
+now move-paper
+start theme=glass
+app quran here=1.1
+news 2
+wait 2500
+press r1
+wait 60
+now move-tab

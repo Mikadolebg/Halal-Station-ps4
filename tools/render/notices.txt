@@ -1,0 +1,53 @@
+# The windows, and an app while it comes.
+start theme=day
+app quran here=1.0 offer=1.1
+app mushaf here=0.9.2
+news 2
+wait 1200
+shot apps-new
+start theme=glass
+app quran here=1.1
+app mushaf here=no
+news 2
+press triangle
+shot install-all
+press circle
+start theme=room
+update 3 0 0
+shot station-new
+press cross
+update 4 0 42
+shot station-loading
+start theme=paper
+app quran here=1.1
+news 2
+press square
+press triangle
+shot remove
+start theme=poster
+app quran here=1.1
+app mushaf here=no
+news 2
+press cross
+shot refused
+start theme=pixel
+app quran here=1.1
+app mushaf here=no
+news 2
+press right
+app mushaf task=2 done=42
+shot coming-pixel
+start theme=day
+app quran here=1.1
+app mushaf task=2 done=42
+news 2
+press right
+shot coming-day
+start theme=summit
+app quran here=1.1
+app mushaf task=6 trouble=4 code=80990018
+news 2
+press right
+shot failed
+press square
+shot failed-inside
