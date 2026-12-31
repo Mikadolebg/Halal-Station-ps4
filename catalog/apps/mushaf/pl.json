@@ -1,0 +1,25 @@
+{
+  "line": "Czytaj Koran na stronach drukowanego mushafu.",
+  "about": "604 strony Koranu z tadżwidem wydawnictwa Dar Al-Maarifah, narysowane na nowo jako kontury: pozostają ostre od dwóch całych stron po sześć wierszy na cały telewizor. Wszystko jest w aplikacji, więc do czytania internet nigdy nie jest potrzebny.",
+  "features": [
+    "604 strony z kolorami tadżwidu, ostre w każdym rozmiarze",
+    "Strony podążają za palcem po panelu dotykowym",
+    "Strona drukowana, pergamin i noc",
+    "Ukryj słowa i odkrywaj je po jednym, żeby się uczyć na pamięć",
+    "Zakładki i chatm, który liczy przeczytane strony",
+    "Wyszukiwanie w Koranie lub w tłumaczeniu"
+  ],
+  "screens": {
+    "pages": "Dwie strony obok siebie, jak w księdze",
+    "enlarged": "Powiększenie na pergaminie",
+    "night": "Nocą",
+    "verse": "Werset i jego tłumaczenie",
+    "memorise": "Słowa wracają po jednym",
+    "surahs": "Sury i strona, do której zmierzasz",
+    "khatmah": "Chatm w tylu dniach, ile chcesz",
+    "search": "Wyszukiwarka pokazuje sam drukowany wiersz"
+  },
+  "companions": {
+    "pdf": "Te same strony w PDF, na komputer lub telefon."
+  }
+}

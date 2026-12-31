@@ -1,0 +1,23 @@
+{
+  "line": "Listen to the Quran. It goes on when you close the app.",
+  "about": "389 recitations from sources that have been there for years. Stream a surah or download it, then leave the app: it keeps playing, even with something else running on the console.",
+  "features": [
+    "389 recitations in 19 riwayat, Hafs and Warsh among them",
+    "Stream, or download a surah or a whole reciter to listen offline",
+    "Each surah resumes where you stopped, reciter by reciter",
+    "Play, pause and skip from the quick menu",
+    "Remote control from a phone or a browser",
+    "Four themes, 15 languages"
+  ],
+  "screens": {
+    "surahs": "The 114 surahs, and the one that plays",
+    "reciters": "The reciters, your favourites first",
+    "recent": "What you listened to last",
+    "emerald": "The Emerald theme",
+    "night": "The Night theme",
+    "sand": "The Sand theme"
+  },
+  "companions": {
+    "companion": "The remote control on your phone. It finds the console by itself."
+  }
+}

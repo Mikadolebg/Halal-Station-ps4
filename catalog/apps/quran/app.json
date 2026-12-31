@@ -1,0 +1,11 @@
+{
+  "title_id": "QRAN00001",
+  "repo": "Mikadolebg/Quran-ps4",
+  "name": "Quran",
+  "arabic": "القرآن الكريم",
+  "color": "#2f62c9",
+  "screens": ["surahs", "reciters", "recent", "emerald", "night", "sand"],
+  "companions": [
+    {"id": "companion", "name": "Quran Companion", "kind": "android", "image": "companion", "url": "https://github.com/Mikadolebg/Quran-ps4-companion/releases/latest"}
+  ]
+}

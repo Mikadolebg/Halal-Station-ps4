@@ -1,0 +1,24 @@
+{
+  "line": "Leer Arabisch lezen: kies een letter en hoor hem.",
+  "about": "Al-Qaidah Al-Madaniyyah, het leesboek voor beginners van sjeik Abd al-Muhsin al-Qasim, imam van de Moskee van de Profeet. Het begint met de 28 letters, voegt de klinkers een voor een toe en gaat dan verder met hele woorden. Je hoeft geen Arabisch te kennen.",
+  "features": [
+    "Elke letter, lettergreep en elk woord is te horen",
+    "Een pauze na elke klank, om hem zelf te zeggen",
+    "Een quiz: je hoort een klank en zoekt het juiste vakje",
+    "De stem gaat langzamer zonder van toonhoogte te veranderen",
+    "Tot vier controllers op dezelfde bladzijde, voor het hele gezin",
+    "19 uitgaven van het boek, 32 talen, geen internet nodig"
+  ],
+  "screens": {
+    "page": "Een letter is gekozen en klinkt",
+    "repeat": "De pauze om na te zeggen, in roze",
+    "quiz": "De quiz",
+    "explanations": "De uitleg van het boek",
+    "contents": "De inhoud, en wat je hebt geleerd",
+    "languages": "De 32 talen"
+  },
+  "companions": {
+    "android": "Hetzelfde boek op een Android-telefoon.",
+    "web": "Hetzelfde boek in een browser, zonder iets te installeren."
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "line": "Impara a leggere l'arabo: scegli una lettera e ascoltala.",
+  "about": "Al-Qaidah Al-Madaniyyah, il libro di lettura per principianti dello sceicco Abd al-Muhsin al-Qasim, imam della Moschea del Profeta. Parte dalle 28 lettere, aggiunge le vocali una alla volta, poi passa alle parole intere. Non serve sapere l'arabo.",
+  "features": [
+    "Ogni lettera, sillaba e parola si può ascoltare",
+    "Una pausa dopo ogni suono, per ripeterlo",
+    "Un quiz: senti un suono e trovi la sua casella",
+    "La voce rallenta senza cambiare tono",
+    "Fino a quattro controller sulla stessa pagina, per tutta la famiglia",
+    "19 edizioni del libro, 32 lingue, senza internet"
+  ],
+  "screens": {
+    "page": "Una lettera scelta e ascoltata",
+    "repeat": "La pausa per ripetere, in rosa",
+    "quiz": "Il quiz",
+    "explanations": "Le spiegazioni del libro",
+    "contents": "L'indice e quello che hai imparato",
+    "languages": "Le 32 lingue"
+  },
+  "companions": {
+    "android": "Lo stesso libro su un telefono Android.",
+    "web": "Lo stesso libro in un browser, senza installare nulla."
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "line": "Arapça okumayı öğren: bir harf seç, sesini duy.",
+  "about": "Al-Qaidah Al-Madaniyyah, Mescid-i Nebevi imamı Şeyh Abdulmuhsin el-Kasım'ın yeni başlayanlar için okuma kitabı. 28 harfle başlar, harekeleri birer birer ekler, sonra tam kelimelere geçer. Hiç Arapça bilmen gerekmez.",
+  "features": [
+    "Her harf, hece ve kelime dinlenebilir",
+    "Her sesten sonra tekrar etmen için bir ara",
+    "Bilmece: bir ses duyarsın, kutusunu bulursun",
+    "Ses, tonu değişmeden yavaşlar",
+    "Aynı sayfada dört kumandaya kadar, tüm aile için",
+    "Kitabın 19 baskısı, 32 dil, internet gerekmez"
+  ],
+  "screens": {
+    "page": "Bir harf seçildi ve okunuyor",
+    "repeat": "Tekrar arası, pembe renkte",
+    "quiz": "Bilmece",
+    "explanations": "Kitabın açıklamaları",
+    "contents": "İçindekiler ve öğrendiklerin",
+    "languages": "32 dil"
+  },
+  "companions": {
+    "android": "Aynı kitap bir Android telefonda.",
+    "web": "Aynı kitap tarayıcıda, hiçbir şey yüklemeden."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "line": "Słuchaj Koranu. Gra dalej po zamknięciu aplikacji.",
+  "about": "389 recytacji ze źródeł działających od lat. Słuchaj sury przez internet albo ją pobierz i wyjdź z aplikacji: gra dalej, nawet gdy na konsoli działa coś innego.",
+  "features": [
+    "389 recytacji w 19 riwajatach, w tym Hafs i Warsh",
+    "Przez internet albo pobierz surę lub całego recytatora i słuchaj offline",
+    "Każda sura wznawia się tam, gdzie skończono, osobno dla każdego recytatora",
+    "Odtwarzanie, pauza i pomijanie z szybkiego menu",
+    "Pilot w telefonie lub przeglądarce",
+    "Cztery motywy, 15 języków"
+  ],
+  "screens": {
+    "surahs": "114 sur i ta, która właśnie gra",
+    "reciters": "Recytatorzy, najpierw ulubieni",
+    "recent": "Ostatnio słuchane",
+    "emerald": "Motyw Szmaragd",
+    "night": "Motyw Noc",
+    "sand": "Motyw Piasek"
+  },
+  "companions": {
+    "companion": "Pilot w twoim telefonie. Sam znajduje konsolę."
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "line": "Lies den Koran auf den Seiten eines gedruckten Mushaf.",
+  "about": "Die 604 Seiten des Tadschwid-Korans von Dar Al-Maarifah, als Umrisse neu gezeichnet: Sie bleiben scharf, von zwei ganzen Seiten bis zu sechs Zeilen über den ganzen Fernseher. Alles steckt in der App, zum Lesen braucht sie nie Internet.",
+  "features": [
+    "604 Seiten mit Tadschwid-Farben, in jeder Größe scharf",
+    "Die Seiten folgen deinem Finger auf dem Touchpad",
+    "Gedruckte Seite, Pergament und Nacht",
+    "Verdecke die Wörter und hol sie einzeln zurück, zum Auswendiglernen",
+    "Lesezeichen und eine Khatma, die deine gelesenen Seiten zählt",
+    "Suche im Koran oder in einer Übersetzung"
+  ],
+  "screens": {
+    "pages": "Zwei Seiten nebeneinander, wie im Buch",
+    "enlarged": "Vergrößert, auf Pergament",
+    "night": "In der Nacht",
+    "verse": "Ein Vers und seine Übersetzung",
+    "memorise": "Die Wörter kommen einzeln zurück",
+    "surahs": "Die Suren, mit der Seite, die du ansteuerst",
+    "khatmah": "Eine Khatma in so vielen Tagen, wie du willst",
+    "search": "Die Suche zeigt die gedruckte Zeile selbst"
+  },
+  "companions": {
+    "pdf": "Dieselben Seiten als PDF, für Computer oder Handy."
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "title_id": "MSHF00001",
+  "repo": "Mikadolebg/Mushaf-ps4",
+  "name": "Mushaf",
+  "arabic": "المصحف الشريف",
+  "color": "#c9a45c",
+  "later": "/user/home/mushaf/versions",
+  "screens": ["pages", "enlarged", "night", "verse", "memorise", "surahs", "khatmah", "search"],
+  "companions": [
+    {"id": "pdf", "name": "Mushaf", "kind": "pdf", "image": "companion", "url": "https://github.com/Mikadolebg/mushaf-tajweed-vector/releases/latest"}
+  ]
+}

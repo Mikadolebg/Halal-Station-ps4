@@ -1,0 +1,23 @@
+{
+  "line": "Ascolta il Corano. Continua anche quando chiudi l'app.",
+  "about": "389 recitazioni da fonti che esistono da anni. Ascolta una sura in streaming o scaricala, poi esci dall'app: continua a suonare, anche con altro in esecuzione sulla console.",
+  "features": [
+    "389 recitazioni in 19 riwayat, tra cui Hafs e Warsh",
+    "In streaming, oppure scarica una sura o un intero recitatore da ascoltare offline",
+    "Ogni sura riprende da dove eri, recitatore per recitatore",
+    "Riproduci, pausa e salta dal menu rapido",
+    "Telecomando da un telefono o un browser",
+    "Quattro temi, 15 lingue"
+  ],
+  "screens": {
+    "surahs": "Le 114 sure, e quella in ascolto",
+    "reciters": "I recitatori, prima i tuoi preferiti",
+    "recent": "Gli ultimi ascolti",
+    "emerald": "Il tema Smeraldo",
+    "night": "Il tema Notte",
+    "sand": "Il tema Sabbia"
+  },
+  "companions": {
+    "companion": "Il telecomando sul tuo telefono. Trova la console da solo."
+  }
+}

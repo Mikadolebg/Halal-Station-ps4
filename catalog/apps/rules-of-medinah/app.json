@@ -1,0 +1,13 @@
+{
+  "title_id": "RMDN00001",
+  "repo": "Mikadolebg/rules-of-medina-ps4",
+  "name": "Rules of Medinah",
+  "arabic": "القاعدة المدنية",
+  "color": "#58a862",
+  "later": "/user/home/rules-of-medinah/versions",
+  "screens": ["page", "repeat", "quiz", "explanations", "contents", "languages"],
+  "companions": [
+    {"id": "android", "name": "Rules of Medina", "kind": "android", "image": "companion", "url": "https://github.com/Mikadolebg/rules-of-medina-app/releases/latest"},
+    {"id": "web", "name": "Rules of Medina", "kind": "web", "image": "companion-web", "url": "https://mikadolebg.github.io/rules-of-medina-website/"}
+  ]
+}

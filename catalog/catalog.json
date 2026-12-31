@@ -1,0 +1,1028 @@
+{
+ "format": "halal-station/1",
+ "date": "2026-12-31T03:41:19Z",
+ "apps": [
+  {
+   "id": "quran",
+   "title_id": "QRAN00001",
+   "repo": "Mikadolebg/Quran-ps4",
+   "name": "Quran",
+   "arabic": "القرآن الكريم",
+   "color": "#2f62c9",
+   "line": {
+    "en": "Listen to the Quran. It goes on when you close the app.",
+    "fr": "Écouter le Coran. Il continue quand on ferme l'application.",
+    "de": "Hör den Koran. Er läuft weiter, wenn du die App schließt.",
+    "nl": "Luister naar de Koran. Hij speelt door als je de app sluit.",
+    "es": "Escucha el Corán. Sigue sonando cuando cierras la app.",
+    "it": "Ascolta il Corano. Continua anche quando chiudi l'app.",
+    "pt": "Ouça o Alcorão. Ele continua quando você fecha o app.",
+    "pl": "Słuchaj Koranu. Gra dalej po zamknięciu aplikacji.",
+    "tr": "Kur'an-ı Kerim dinle. Uygulamayı kapatsan da devam eder.",
+    "ru": "Слушайте Коран. Чтение продолжается и после выхода из приложения.",
+    "zh-Hans": "聆听古兰经。关闭应用后，诵读仍会继续。",
+    "zh-Hant": "聆聽古蘭經。關閉應用程式後，誦讀仍會繼續。",
+    "ja": "クルアーンを聴きましょう。アプリを閉じても流れ続けます。",
+    "ko": "꾸란을 들어 보세요. 앱을 닫아도 계속 이어져요.",
+    "ar": "استمع إلى القرآن الكريم، وتستمر التلاوة بعد إغلاق التطبيق."
+   },
+   "about": {
+    "en": "389 recitations from sources that have been there for years. Stream a surah or download it, then leave the app: it keeps playing, even with something else running on the console.",
+    "fr": "389 récitations, prises à des sources établies depuis des années. Écoutez une sourate en direct ou téléchargez-la, puis quittez l'application : la récitation continue, même avec autre chose de lancé sur la console.",
+    "de": "389 Rezitationen aus Quellen, die es seit Jahren gibt. Streame eine Sure oder lade sie herunter und verlass dann die App: Sie läuft weiter, auch wenn auf der Konsole etwas anderes läuft.",
+    "nl": "389 recitaties uit bronnen die al jaren bestaan. Stream een soera of download haar en verlaat dan de app: ze speelt door, ook als er iets anders op de console draait.",
+    "es": "389 recitaciones de fuentes que llevan años en pie. Escucha una sura en directo o descárgala y sal de la app: sigue sonando, aunque haya otra cosa abierta en la consola.",
+    "it": "389 recitazioni da fonti che esistono da anni. Ascolta una sura in streaming o scaricala, poi esci dall'app: continua a suonare, anche con altro in esecuzione sulla console.",
+    "pt": "389 recitações de fontes que existem há anos. Ouça uma sura pela internet ou transfira-a e saia do app: ela continua tocando, mesmo com outra coisa aberta no console.",
+    "pl": "389 recytacji ze źródeł działających od lat. Słuchaj sury przez internet albo ją pobierz i wyjdź z aplikacji: gra dalej, nawet gdy na konsoli działa coś innego.",
+    "tr": "Yıllardır yayında olan kaynaklardan 389 tilavet. Bir sureyi dinle ya da indir, sonra uygulamadan çık: konsolda başka bir şey çalışsa bile çalmaya devam eder.",
+    "ru": "389 чтений из источников, которые работают уже многие годы. Слушайте суру из сети или скачайте её и выйдите из приложения: она продолжит звучать, даже если на консоли запущено что-то другое.",
+    "zh-Hans": "389 套诵读，来自多年稳定存在的来源。在线播放或下载一个章节，然后离开应用：即使主机上在运行别的内容，它也会继续播放。",
+    "zh-Hant": "389 套誦讀，來自多年穩定存在的來源。線上播放或下載一個章節，然後離開應用程式：即使主機上在執行別的內容，它也會繼續播放。",
+    "ja": "長年続いている配信元の 389 の読誦を収録しています。スーラをそのまま再生するかダウンロードして、アプリを閉じてください。本体でほかのものを動かしていても再生が続きます。",
+    "ko": "오랫동안 운영되어 온 출처의 낭송 389개가 있어요. 수라를 바로 듣거나 내려받은 뒤 앱을 나가도, 콘솔에서 다른 것을 실행하는 중에도 계속 재생돼요.",
+    "ar": "389 تلاوة من مصادر معروفة منذ سنوات. استمع إلى السورة مباشرة أو نزّلها، ثم اخرج من التطبيق: تستمر التلاوة حتى مع تشغيل شيء آخر على الجهاز."
+   },
+   "features": {
+    "en": [
+     "389 recitations in 19 riwayat, Hafs and Warsh among them",
+     "Stream, or download a surah or a whole reciter to listen offline",
+     "Each surah resumes where you stopped, reciter by reciter",
+     "Play, pause and skip from the quick menu",
+     "Remote control from a phone or a browser",
+     "Four themes, 15 languages"
+    ],
+    "fr": [
+     "389 récitations dans 19 lectures, dont Hafs et Warsh",
+     "En direct, ou téléchargées pour écouter sans Internet, une sourate ou tout un récitateur",
+     "Chaque sourate reprend où vous l'aviez laissée, pour chaque récitateur",
+     "Lecture, pause et sourate suivante depuis le menu rapide",
+     "Télécommande depuis un téléphone ou un navigateur",
+     "Quatre thèmes, 15 langues"
+    ],
+    "de": [
+     "389 Rezitationen in 19 Riwayat, darunter Hafs und Warsh",
+     "Streamen, oder eine Sure oder einen ganzen Rezitator zum Offline-Hören laden",
+     "Jede Sure geht dort weiter, wo du aufgehört hast, für jeden Rezitator",
+     "Abspielen, Pause und Überspringen im Schnellmenü",
+     "Fernbedienung vom Handy oder Browser aus",
+     "Vier Designs, 15 Sprachen"
+    ],
+    "nl": [
+     "389 recitaties in 19 riwayat, waaronder Hafs en Warsh",
+     "Streamen, of een soera of een hele reciteerder downloaden om offline te luisteren",
+     "Elke soera gaat verder waar je stopte, per reciteerder",
+     "Afspelen, pauzeren en overslaan vanuit het snelmenu",
+     "Afstandsbediening via telefoon of browser",
+     "Vier thema's, 15 talen"
+    ],
+    "es": [
+     "389 recitaciones en 19 riwayat, entre ellas Hafs y Warsh",
+     "En directo, o descarga una sura o un recitador entero para escuchar sin conexión",
+     "Cada sura sigue donde la dejaste, recitador por recitador",
+     "Reproducir, pausar y saltar desde el menú rápido",
+     "Control remoto desde un móvil o un navegador",
+     "Cuatro temas, 15 idiomas"
+    ],
+    "it": [
+     "389 recitazioni in 19 riwayat, tra cui Hafs e Warsh",
+     "In streaming, oppure scarica una sura o un intero recitatore da ascoltare offline",
+     "Ogni sura riprende da dove eri, recitatore per recitatore",
+     "Riproduci, pausa e salta dal menu rapido",
+     "Telecomando da un telefono o un browser",
+     "Quattro temi, 15 lingue"
+    ],
+    "pt": [
+     "389 recitações em 19 riwayat, entre elas Hafs e Warsh",
+     "Pela internet, ou transfira uma sura ou um recitador inteiro para ouvir offline",
+     "Cada sura continua de onde você parou, recitador por recitador",
+     "Tocar, pausar e avançar pelo menu rápido",
+     "Controle remoto por um telefone ou um navegador",
+     "Quatro temas, 15 idiomas"
+    ],
+    "pl": [
+     "389 recytacji w 19 riwajatach, w tym Hafs i Warsh",
+     "Przez internet albo pobierz surę lub całego recytatora i słuchaj offline",
+     "Każda sura wznawia się tam, gdzie skończono, osobno dla każdego recytatora",
+     "Odtwarzanie, pauza i pomijanie z szybkiego menu",
+     "Pilot w telefonie lub przeglądarce",
+     "Cztery motywy, 15 języków"
+    ],
+    "tr": [
+     "Hafs ve Warsh dahil 19 rivayette 389 tilavet",
+     "Anında dinle ya da çevrimdışı için bir sureyi veya bir kârinin tümünü indir",
+     "Her sure, her kâri için kaldığın yerden devam eder",
+     "Hızlı menüden oynat, duraklat ve atla",
+     "Telefondan ya da tarayıcıdan uzaktan kumanda",
+     "Dört tema, 15 dil"
+    ],
+    "ru": [
+     "389 чтений в 19 риваятах, среди них Hafs и Warsh",
+     "Слушайте из сети или скачайте суру или всего чтеца, чтобы слушать без интернета",
+     "Каждая сура продолжается с места остановки, отдельно для каждого чтеца",
+     "Пуск, пауза и переход из быстрого меню",
+     "Управление с телефона или из браузера",
+     "Четыре темы, 15 языков"
+    ],
+    "zh-Hans": [
+     "19 种传述的 389 套诵读，包括 Hafs 和 Warsh",
+     "可在线播放，也可下载单个章节或某位诵读者的全部内容离线收听",
+     "每位诵读者的每个章节都从上次停下处继续",
+     "在快捷菜单中播放、暂停和切换",
+     "可用手机或浏览器遥控",
+     "四种主题，15 种语言"
+    ],
+    "zh-Hant": [
+     "19 種傳述的 389 套誦讀，包括 Hafs 和 Warsh",
+     "可線上播放，也可下載單一章節或某位誦讀者的全部內容離線收聽",
+     "每位誦讀者的每個章節都從上次停下處繼續",
+     "在快速選單中播放、暫停和切換",
+     "可用手機或瀏覽器遙控",
+     "四種主題，15 種語言"
+    ],
+    "ja": [
+     "19 のリワーヤによる 389 の読誦。Hafs と Warsh も含まれます",
+     "そのまま再生するか、スーラや読誦者の全音声をダウンロードしてオフラインで聴けます",
+     "読誦者ごとに、各スーラは止めた所から再開します",
+     "クイックメニューから再生、一時停止、スキップができます",
+     "スマホやブラウザからリモート操作できます",
+     "4 つのテーマ、15 の言語"
+    ],
+    "ko": [
+     "19개 리와야의 낭송 389개, Hafs와 Warsh 포함",
+     "바로 듣거나, 수라 하나 또는 낭송자 전체를 내려받아 오프라인으로 들어요",
+     "낭송자마다 각 수라는 멈춘 곳부터 이어져요",
+     "빠른 메뉴에서 재생, 일시정지, 건너뛰기",
+     "휴대폰이나 브라우저로 원격 조작",
+     "테마 4개, 언어 15개"
+    ],
+    "ar": [
+     "389 تلاوة في 19 رواية، منها حفص وورش",
+     "استماع مباشر، أو تنزيل سورة أو تلاوات قارئ كاملة للاستماع دون إنترنت",
+     "تستأنف كل سورة من حيث توقفت، لكل قارئ على حدة",
+     "تشغيل وإيقاف وانتقال من القائمة السريعة",
+     "تحكم عن بعد من الهاتف أو المتصفح",
+     "أربعة مظاهر و15 لغة"
+    ]
+   },
+   "icon": "quran-icon-1d351e53a0.webp",
+   "screens": [
+    {
+     "image": "quran-surahs-d456848567.webp",
+     "says": {
+      "en": "The 114 surahs, and the one that plays",
+      "fr": "Les 114 sourates, et celle qui est récitée",
+      "de": "Die 114 Suren und die, die gerade läuft",
+      "nl": "De 114 soera's, en die nu speelt",
+      "es": "Las 114 suras, y la que está sonando",
+      "it": "Le 114 sure, e quella in ascolto",
+      "pt": "As 114 suras, e a que está tocando",
+      "pl": "114 sur i ta, która właśnie gra",
+      "tr": "114 sure ve çalmakta olan",
+      "ru": "114 сур и та, что звучит",
+      "zh-Hans": "114 个章节，以及正在播放的那一章",
+      "zh-Hant": "114 個章節，以及正在播放的那一章",
+      "ja": "114 のスーラと、再生中のスーラ",
+      "ko": "114개 수라와 지금 재생 중인 수라",
+      "ar": "السور الـ114، والسورة التي تُتلى الآن"
+     }
+    },
+    {
+     "image": "quran-reciters-a92a485ae1.webp",
+     "says": {
+      "en": "The reciters, your favourites first",
+      "fr": "Les récitateurs, vos favoris en premier",
+      "de": "Die Rezitatoren, deine Favoriten zuerst",
+      "nl": "De reciteerders, je favorieten eerst",
+      "es": "Los recitadores, tus favoritos primero",
+      "it": "I recitatori, prima i tuoi preferiti",
+      "pt": "Os recitadores, os seus favoritos primeiro",
+      "pl": "Recytatorzy, najpierw ulubieni",
+      "tr": "Kâriler, favorilerin en başta",
+      "ru": "Чтецы, сначала ваши избранные",
+      "zh-Hans": "诵读者列表，收藏的排在前面",
+      "zh-Hant": "誦讀者列表，收藏的排在前面",
+      "ja": "読誦者の一覧。お気に入りが先頭です",
+      "ko": "낭송자 목록, 즐겨찾기가 먼저",
+      "ar": "القراء، والمفضلون أولًا"
+     }
+    },
+    {
+     "image": "quran-recent-4a3a6d47bc.webp",
+     "says": {
+      "en": "What you listened to last",
+      "fr": "Vos dernières écoutes",
+      "de": "Was du zuletzt gehört hast",
+      "nl": "Wat je het laatst hebt beluisterd",
+      "es": "Lo último que escuchaste",
+      "it": "Gli ultimi ascolti",
+      "pt": "O que você ouviu por último",
+      "pl": "Ostatnio słuchane",
+      "tr": "En son dinlediklerin",
+      "ru": "То, что вы слушали недавно",
+      "zh-Hans": "你最近听过的内容",
+      "zh-Hant": "你最近聽過的內容",
+      "ja": "最近聴いたもの",
+      "ko": "최근에 들은 것",
+      "ar": "آخر ما استمعت إليه"
+     }
+    },
+    {
+     "image": "quran-emerald-415fb5294d.webp",
+     "says": {
+      "en": "The Emerald theme",
+      "fr": "Le thème Émeraude",
+      "de": "Das Design Smaragd",
+      "nl": "Het thema Smaragd",
+      "es": "El tema Esmeralda",
+      "it": "Il tema Smeraldo",
+      "pt": "O tema Esmeralda",
+      "pl": "Motyw Szmaragd",
+      "tr": "Zümrüt teması",
+      "ru": "Тема «Изумруд»",
+      "zh-Hans": "翡翠主题",
+      "zh-Hant": "翡翠主題",
+      "ja": "エメラルドのテーマ",
+      "ko": "에메랄드 테마",
+      "ar": "مظهر الزمرد"
+     }
+    },
+    {
+     "image": "quran-night-dcd52d1c0a.webp",
+     "says": {
+      "en": "The Night theme",
+      "fr": "Le thème Nuit",
+      "de": "Das Design Nacht",
+      "nl": "Het thema Nacht",
+      "es": "El tema Noche",
+      "it": "Il tema Notte",
+      "pt": "O tema Noite",
+      "pl": "Motyw Noc",
+      "tr": "Gece teması",
+      "ru": "Тема «Ночь»",
+      "zh-Hans": "夜色主题",
+      "zh-Hant": "夜色主題",
+      "ja": "夜のテーマ",
+      "ko": "밤 테마",
+      "ar": "مظهر الليل"
+     }
+    },
+    {
+     "image": "quran-sand-927fcc4693.webp",
+     "says": {
+      "en": "The Sand theme",
+      "fr": "Le thème Sable",
+      "de": "Das Design Sand",
+      "nl": "Het thema Zand",
+      "es": "El tema Arena",
+      "it": "Il tema Sabbia",
+      "pt": "O tema Areia",
+      "pl": "Motyw Piasek",
+      "tr": "Kum teması",
+      "ru": "Тема «Песок»",
+      "zh-Hans": "沙色主题",
+      "zh-Hant": "沙色主題",
+      "ja": "砂のテーマ",
+      "ko": "모래 테마",
+      "ar": "مظهر الرمل"
+     }
+    }
+   ],
+   "companions": [
+    {
+     "name": "Quran Companion",
+     "kind": "android",
+     "url": "https://github.com/Mikadolebg/Quran-ps4-companion/releases/latest",
+     "says": {
+      "en": "The remote control on your phone. It finds the console by itself.",
+      "fr": "La télécommande sur votre téléphone. Elle trouve la console toute seule.",
+      "de": "Die Fernbedienung auf deinem Handy. Sie findet die Konsole von selbst.",
+      "nl": "De afstandsbediening op je telefoon. Die vindt de console vanzelf.",
+      "es": "El control remoto en tu móvil. Encuentra la consola solo.",
+      "it": "Il telecomando sul tuo telefono. Trova la console da solo.",
+      "pt": "O controle remoto no seu telefone. Ele encontra o console sozinho.",
+      "pl": "Pilot w twoim telefonie. Sam znajduje konsolę.",
+      "tr": "Telefonundaki uzaktan kumanda. Konsolu kendisi bulur.",
+      "ru": "Пульт на вашем телефоне. Он сам находит консоль.",
+      "zh-Hans": "手机上的遥控器，会自动找到主机。",
+      "zh-Hant": "手機上的遙控器，會自動找到主機。",
+      "ja": "スマホで使うリモコンです。本体は自動で見つけます。",
+      "ko": "휴대폰용 리모컨이에요. 콘솔을 알아서 찾아요.",
+      "ar": "جهاز التحكم على هاتفك، ويجد جهاز PS4 بنفسه."
+     },
+     "image": "quran-companion-2d238b5bec.webp"
+    }
+   ],
+   "release": {
+    "version": "1.1",
+    "url": "https://github.com/Mikadolebg/Quran-ps4/releases/download/v1.1/IV0000-QRAN00001_00-QURANPS400000000.pkg",
+    "size": 6619136,
+    "sha256": "56e0d0579870f04c8cc69753875af6aca4cabd9b56b1fb308e39dc96aaca788b",
+    "notes": "The app now starts with Maher Al-Muaiqly, and Mishary Alafasy is no longer among the first favourites. He is still in the list of reciters.\n\nIf you already have 1.0, install this one over it. Your favourites and downloads stay as they are.\n\nSHA-256: `56e0d0579870f04c8cc69753875af6aca4cabd9b56b1fb308e39dc96aaca788b`\n"
+   }
+  },
+  {
+   "id": "mushaf",
+   "title_id": "MSHF00001",
+   "repo": "Mikadolebg/Mushaf-ps4",
+   "name": "Mushaf",
+   "arabic": "المصحف الشريف",
+   "color": "#c9a45c",
+   "later": "/user/home/mushaf/versions",
+   "line": {
+    "en": "Read the Quran on the pages of a printed mushaf.",
+    "fr": "Lire le Coran sur les pages d'un mushaf imprimé.",
+    "de": "Lies den Koran auf den Seiten eines gedruckten Mushaf.",
+    "nl": "Lees de Koran op de bladzijden van een gedrukte mushaf.",
+    "es": "Lee el Corán en las páginas de un mushaf impreso.",
+    "it": "Leggi il Corano sulle pagine di un mushaf stampato.",
+    "pt": "Leia o Alcorão nas páginas de um mushaf impresso.",
+    "pl": "Czytaj Koran na stronach drukowanego mushafu.",
+    "tr": "Kur'an-ı Kerim'i basılı mushaf sayfalarından oku.",
+    "ru": "Читайте Коран по страницам печатного мусхафа.",
+    "zh-Hans": "在印刷版经书的页面上诵读古兰经。",
+    "zh-Hant": "在印刷版經書的頁面上誦讀古蘭經。",
+    "ja": "印刷されたムスハフのページでクルアーンを読みましょう。",
+    "ko": "인쇄된 무스하프의 지면으로 꾸란을 읽어요.",
+    "ar": "اقرأ القرآن الكريم على صفحات مصحف مطبوع."
+   },
+   "about": {
+    "en": "The 604 pages of the Tajweed Quran of Dar Al-Maarifah, redrawn as outlines: they stay sharp from two whole pages down to six lines across the television. Everything is in the app, so it never needs the internet to read.",
+    "fr": "Les 604 pages du Coran tajwid de Dar Al-Maarifah, redessinées en tracés : elles restent nettes, de deux pages entières jusqu'à six lignes sur toute la télévision. Tout est dans l'application : la lecture n'a jamais besoin d'Internet.",
+    "de": "Die 604 Seiten des Tadschwid-Korans von Dar Al-Maarifah, als Umrisse neu gezeichnet: Sie bleiben scharf, von zwei ganzen Seiten bis zu sechs Zeilen über den ganzen Fernseher. Alles steckt in der App, zum Lesen braucht sie nie Internet.",
+    "nl": "De 604 bladzijden van de tadjwied-Koran van Dar Al-Maarifah, opnieuw getekend als contouren: ze blijven scherp, van twee hele bladzijden tot zes regels over de hele televisie. Alles zit in de app, dus lezen kan altijd zonder internet.",
+    "es": "Las 604 páginas del Corán con tajwid de Dar Al-Maarifah, redibujadas como trazos: se ven nítidas desde dos páginas enteras hasta seis líneas a lo ancho del televisor. Todo está en la app, así que para leer nunca hace falta internet.",
+    "it": "Le 604 pagine del Corano con tajwid di Dar Al-Maarifah, ridisegnate a tracciati: restano nitide da due pagine intere fino a sei righe su tutto il televisore. È tutto nell'app, quindi per leggere non serve mai internet.",
+    "pt": "As 604 páginas do Alcorão com tajwid da Dar Al-Maarifah, redesenhadas em contornos: ficam nítidas desde duas páginas inteiras até seis linhas em toda a televisão. Está tudo no app, por isso a leitura nunca precisa de internet.",
+    "pl": "604 strony Koranu z tadżwidem wydawnictwa Dar Al-Maarifah, narysowane na nowo jako kontury: pozostają ostre od dwóch całych stron po sześć wierszy na cały telewizor. Wszystko jest w aplikacji, więc do czytania internet nigdy nie jest potrzebny.",
+    "tr": "Dar Al-Maarifah'ın tecvidli Kur'an-ı Kerim'inin 604 sayfası çizgilerle yeniden çizildi: tam iki sayfadan ekranı kaplayan altı satıra kadar net kalır. Her şey uygulamanın içinde, okumak için internet hiç gerekmez.",
+    "ru": "604 страницы Корана с таджвидом издательства Dar Al-Maarifah, заново прорисованные контурами: они остаются чёткими и при двух целых страницах, и при шести строках на весь экран. Всё уже в приложении, интернет для чтения не нужен.",
+    "zh-Hans": "Dar Al-Maarifah 泰吉威德版古兰经的 604 页，以矢量轮廓重新绘制：从并排两整页到电视上只显示六行，都保持清晰。内容全部在应用内，阅读从不需要联网。",
+    "zh-Hant": "Dar Al-Maarifah 泰吉威德版古蘭經的 604 頁，以向量輪廓重新繪製：從並排兩整頁到電視上只顯示六行，都保持清晰。內容全部在應用程式內，閱讀完全不需要網路。",
+    "ja": "Dar Al-Maarifah のタジュウィード版クルアーン全 604 ページを輪郭線で描き直しました。見開き全体から画面いっぱいの 6 行まで、くっきり表示されます。すべてアプリに入っているので、読むのにネットは不要です。",
+    "ko": "Dar Al-Maarifah의 타지위드 꾸란 604쪽을 윤곽선으로 다시 그렸어요. 두 쪽 전체부터 화면에 여섯 줄만 띄울 때까지 선명해요. 모두 앱에 들어 있어 읽는 데 인터넷이 필요 없어요.",
+    "ar": "صفحات مصحف التجويد الـ604 من دار المعرفة، أُعيد رسمها بخطوط متجهة فتبقى واضحة من صفحتين كاملتين إلى ستة أسطر بعرض الشاشة. كل شيء داخل التطبيق، فلا تحتاج القراءة إلى إنترنت أبدًا."
+   },
+   "features": {
+    "en": [
+     "604 pages with their tajweed colours, sharp at any size",
+     "The pages follow your finger on the touch pad",
+     "Printed page, parchment and night",
+     "Hide the words and get them back one by one, to memorise",
+     "Bookmarks, and a khatmah that counts the pages you read",
+     "Search in the Quran or in a translation"
+    ],
+    "fr": [
+     "604 pages avec leurs couleurs de tajwid, nettes à toutes les tailles",
+     "Les pages suivent votre doigt sur le pavé tactile",
+     "Page imprimée, parchemin et nuit",
+     "Les mots se cachent et reviennent un par un, pour mémoriser",
+     "Des signets, et une khatma qui compte les pages lues",
+     "Recherche dans le Coran ou dans une traduction"
+    ],
+    "de": [
+     "604 Seiten mit Tadschwid-Farben, in jeder Größe scharf",
+     "Die Seiten folgen deinem Finger auf dem Touchpad",
+     "Gedruckte Seite, Pergament und Nacht",
+     "Verdecke die Wörter und hol sie einzeln zurück, zum Auswendiglernen",
+     "Lesezeichen und eine Khatma, die deine gelesenen Seiten zählt",
+     "Suche im Koran oder in einer Übersetzung"
+    ],
+    "nl": [
+     "604 bladzijden met tadjwiedkleuren, scherp op elk formaat",
+     "De bladzijden volgen je vinger op het touchpad",
+     "Gedrukte bladzijde, perkament en nacht",
+     "Verberg de woorden en haal ze een voor een terug, om te memoriseren",
+     "Bladwijzers, en een khatma die je gelezen bladzijden telt",
+     "Zoeken in de Koran of in een vertaling"
+    ],
+    "es": [
+     "604 páginas con los colores del tajwid, nítidas a cualquier tamaño",
+     "Las páginas siguen tu dedo en el panel táctil",
+     "Página impresa, pergamino y noche",
+     "Oculta las palabras y recupéralas una a una, para memorizar",
+     "Marcadores, y una khatma que cuenta las páginas que lees",
+     "Busca en el Corán o en una traducción"
+    ],
+    "it": [
+     "604 pagine con i colori del tajwid, nitide a ogni grandezza",
+     "Le pagine seguono il dito sul touch pad",
+     "Pagina stampata, pergamena e notte",
+     "Nascondi le parole e falle tornare una alla volta, per memorizzare",
+     "Segnalibri, e una khatma che conta le pagine lette",
+     "Cerca nel Corano o in una traduzione"
+    ],
+    "pt": [
+     "604 páginas com as cores do tajwid, nítidas em qualquer tamanho",
+     "As páginas seguem o seu dedo no touchpad",
+     "Página impressa, pergaminho e noite",
+     "Esconda as palavras e traga-as de volta uma a uma, para memorizar",
+     "Marcadores e uma khatmah que conta as páginas lidas",
+     "Pesquisa no Alcorão ou numa tradução"
+    ],
+    "pl": [
+     "604 strony z kolorami tadżwidu, ostre w każdym rozmiarze",
+     "Strony podążają za palcem po panelu dotykowym",
+     "Strona drukowana, pergamin i noc",
+     "Ukryj słowa i odkrywaj je po jednym, żeby się uczyć na pamięć",
+     "Zakładki i chatm, który liczy przeczytane strony",
+     "Wyszukiwanie w Koranie lub w tłumaczeniu"
+    ],
+    "tr": [
+     "Tecvid renkleriyle 604 sayfa, her boyutta net",
+     "Sayfalar dokunmatik yüzeyde parmağını izler",
+     "Basılı sayfa, parşömen ve gece",
+     "Ezber için kelimeleri gizle ve tek tek geri getir",
+     "Yer imleri ve okuduğun sayfaları sayan bir hatim",
+     "Kur'an-ı Kerim'de ya da bir mealde arama"
+    ],
+    "ru": [
+     "604 страницы с цветами таджвида, чёткие в любом размере",
+     "Страницы следуют за пальцем на сенсорной панели",
+     "Печатная страница, пергамент и ночь",
+     "Скрывайте слова и открывайте по одному, чтобы заучить",
+     "Закладки и хатм, который считает прочитанные страницы",
+     "Поиск по Корану или по переводу"
+    ],
+    "zh-Hans": [
+     "604 页泰吉威德彩色标注，任意大小都清晰",
+     "页面随触控板上的手指移动",
+     "印刷页面、羊皮纸和夜间三种外观",
+     "隐藏词语再逐个显示，帮助背诵",
+     "书签，以及统计已读页数的通读计划",
+     "可在古兰经原文或译文中搜索"
+    ],
+    "zh-Hant": [
+     "604 頁泰吉威德彩色標示，任何大小都清晰",
+     "頁面隨觸控板上的手指移動",
+     "印刷頁面、羊皮紙和夜間三種外觀",
+     "隱藏詞語再逐一顯示，幫助背誦",
+     "書籤，以及統計已讀頁數的通讀計畫",
+     "可在古蘭經原文或譯文中搜尋"
+    ],
+    "ja": [
+     "タジュウィードの色分けつき 604 ページ、どの大きさでも鮮明",
+     "ページがタッチパッドの指の動きに沿って動きます",
+     "印刷ページ、羊皮紙、夜の 3 つの表示",
+     "単語を隠して 1 つずつ表示し、暗記できます",
+     "しおりと、読んだページを数えるハトム",
+     "クルアーン本文や翻訳を検索できます"
+    ],
+    "ko": [
+     "타지위드 색 표시가 있는 604쪽, 어떤 크기에서도 선명",
+     "터치 패드의 손가락을 따라 페이지가 움직여요",
+     "인쇄 지면, 양피지, 밤 화면",
+     "단어를 가리고 하나씩 다시 보며 암기해요",
+     "책갈피와 읽은 쪽수를 세는 하트마",
+     "꾸란이나 번역본에서 검색"
+    ],
+    "ar": [
+     "604 صفحات بألوان التجويد، واضحة بكل الأحجام",
+     "الصفحات تتبع إصبعك على لوحة اللمس",
+     "صفحة مطبوعة، ورق عتيق، وليل",
+     "إخفاء الكلمات وإظهارها كلمة كلمة، للحفظ",
+     "علامات، وختمة تَعُدّ الصفحات التي قرأتها",
+     "بحث في القرآن أو في ترجمة"
+    ]
+   },
+   "icon": "mushaf-icon-ee884c5a19.webp",
+   "screens": [
+    {
+     "image": "mushaf-pages-7a2933298b.webp",
+     "says": {
+      "en": "Two pages side by side, as in the book",
+      "fr": "Deux pages côte à côte, comme dans le livre",
+      "de": "Zwei Seiten nebeneinander, wie im Buch",
+      "nl": "Twee bladzijden naast elkaar, zoals in het boek",
+      "es": "Dos páginas juntas, como en el libro",
+      "it": "Due pagine affiancate, come nel libro",
+      "pt": "Duas páginas lado a lado, como no livro",
+      "pl": "Dwie strony obok siebie, jak w księdze",
+      "tr": "Kitaptaki gibi yan yana iki sayfa",
+      "ru": "Две страницы рядом, как в книге",
+      "zh-Hans": "两页并排，如同书本",
+      "zh-Hant": "兩頁並排，如同書本",
+      "ja": "本のように並んだ 2 ページ",
+      "ko": "책처럼 나란히 놓인 두 쪽",
+      "ar": "صفحتان جنبًا إلى جنب كما في المصحف"
+     }
+    },
+    {
+     "image": "mushaf-enlarged-fe904eab06.webp",
+     "says": {
+      "en": "Enlarged, on parchment",
+      "fr": "En grand, sur parchemin",
+      "de": "Vergrößert, auf Pergament",
+      "nl": "Vergroot, op perkament",
+      "es": "Ampliado, sobre pergamino",
+      "it": "Ingrandito, su pergamena",
+      "pt": "Ampliado, em pergaminho",
+      "pl": "Powiększenie na pergaminie",
+      "tr": "Büyütülmüş, parşömen üzerinde",
+      "ru": "Крупно, на пергаменте",
+      "zh-Hans": "放大显示，羊皮纸外观",
+      "zh-Hant": "放大顯示，羊皮紙外觀",
+      "ja": "羊皮紙の表示で拡大",
+      "ko": "양피지 화면에서 확대",
+      "ar": "تكبير على ورق عتيق"
+     }
+    },
+    {
+     "image": "mushaf-night-df848154ab.webp",
+     "says": {
+      "en": "At night",
+      "fr": "La nuit",
+      "de": "In der Nacht",
+      "nl": "'s Nachts",
+      "es": "De noche",
+      "it": "Di notte",
+      "pt": "À noite",
+      "pl": "Nocą",
+      "tr": "Gece görünümü",
+      "ru": "Ночью",
+      "zh-Hans": "夜间外观",
+      "zh-Hant": "夜間外觀",
+      "ja": "夜の表示",
+      "ko": "밤 화면",
+      "ar": "في الليل"
+     }
+    },
+    {
+     "image": "mushaf-verse-95b055cd27.webp",
+     "says": {
+      "en": "A verse and its translation",
+      "fr": "Un verset et sa traduction",
+      "de": "Ein Vers und seine Übersetzung",
+      "nl": "Een vers en zijn vertaling",
+      "es": "Una aleya y su traducción",
+      "it": "Un versetto e la sua traduzione",
+      "pt": "Um versículo e a sua tradução",
+      "pl": "Werset i jego tłumaczenie",
+      "tr": "Bir ayet ve meali",
+      "ru": "Аят и его перевод",
+      "zh-Hans": "一节经文及其译文",
+      "zh-Hant": "一節經文及其譯文",
+      "ja": "アーヤとその翻訳",
+      "ko": "아야 하나와 번역",
+      "ar": "آية وترجمتها"
+     }
+    },
+    {
+     "image": "mushaf-memorise-5637366ea4.webp",
+     "says": {
+      "en": "The words come back one by one",
+      "fr": "Les mots reviennent un par un",
+      "de": "Die Wörter kommen einzeln zurück",
+      "nl": "De woorden komen een voor een terug",
+      "es": "Las palabras vuelven una a una",
+      "it": "Le parole tornano una alla volta",
+      "pt": "As palavras voltam uma a uma",
+      "pl": "Słowa wracają po jednym",
+      "tr": "Kelimeler tek tek geri gelir",
+      "ru": "Слова возвращаются по одному",
+      "zh-Hans": "词语逐个重新显现",
+      "zh-Hant": "詞語逐一重新顯現",
+      "ja": "単語が 1 つずつ戻ります",
+      "ko": "단어가 하나씩 다시 나타나요",
+      "ar": "تعود الكلمات واحدة واحدة"
+     }
+    },
+    {
+     "image": "mushaf-surahs-9c29248b5f.webp",
+     "says": {
+      "en": "The surahs, with the page you are heading for",
+      "fr": "Les sourates, avec la page où vous allez",
+      "de": "Die Suren, mit der Seite, die du ansteuerst",
+      "nl": "De soera's, met de bladzijde waar je heen gaat",
+      "es": "Las suras, con la página a la que vas",
+      "it": "Le sure, con la pagina dove stai andando",
+      "pt": "As suras, com a página para onde você vai",
+      "pl": "Sury i strona, do której zmierzasz",
+      "tr": "Sureler ve gideceğin sayfa",
+      "ru": "Суры и страница, куда вы направляетесь",
+      "zh-Hans": "章节列表，以及将要前往的页面",
+      "zh-Hant": "章節列表，以及將要前往的頁面",
+      "ja": "スーラの一覧と、移動先のページ",
+      "ko": "수라 목록과 이동할 페이지",
+      "ar": "السور، مع الصفحة التي تتجه إليها"
+     }
+    },
+    {
+     "image": "mushaf-khatmah-be69e8d7ea.webp",
+     "says": {
+      "en": "A khatmah in as many days as you like",
+      "fr": "Une khatma en autant de jours que vous voulez",
+      "de": "Eine Khatma in so vielen Tagen, wie du willst",
+      "nl": "Een khatma in zoveel dagen als je wilt",
+      "es": "Una khatma en los días que quieras",
+      "it": "Una khatma in quanti giorni vuoi",
+      "pt": "Uma khatmah em quantos dias você quiser",
+      "pl": "Chatm w tylu dniach, ile chcesz",
+      "tr": "Dilediğin kadar günde bir hatim",
+      "ru": "Хатм за столько дней, сколько захотите",
+      "zh-Hans": "按你想要的天数完成通读",
+      "zh-Hant": "按你想要的天數完成通讀",
+      "ja": "好きな日数で進めるハトム",
+      "ko": "원하는 날수로 정하는 하트마",
+      "ar": "ختمة في عدد الأيام الذي تختاره"
+     }
+    },
+    {
+     "image": "mushaf-search-f1ab7f42f2.webp",
+     "says": {
+      "en": "Search shows the printed line itself",
+      "fr": "La recherche montre la ligne imprimée elle-même",
+      "de": "Die Suche zeigt die gedruckte Zeile selbst",
+      "nl": "Zoeken toont de gedrukte regel zelf",
+      "es": "La búsqueda muestra la propia línea impresa",
+      "it": "La ricerca mostra la riga stampata stessa",
+      "pt": "A pesquisa mostra a própria linha impressa",
+      "pl": "Wyszukiwarka pokazuje sam drukowany wiersz",
+      "tr": "Arama, basılı satırın kendisini gösterir",
+      "ru": "Поиск показывает саму печатную строку",
+      "zh-Hans": "搜索结果直接显示印刷的原行",
+      "zh-Hant": "搜尋結果直接顯示印刷的原行",
+      "ja": "検索結果は印刷された行そのものを表示します",
+      "ko": "검색하면 인쇄된 줄을 그대로 보여 줘요",
+      "ar": "يعرض البحث السطر المطبوع نفسه"
+     }
+    }
+   ],
+   "companions": [
+    {
+     "name": "Mushaf",
+     "kind": "pdf",
+     "url": "https://github.com/Mikadolebg/mushaf-tajweed-vector/releases/latest",
+     "says": {
+      "en": "The same pages in a PDF, for a computer or a phone.",
+      "fr": "Les mêmes pages en PDF, pour un ordinateur ou un téléphone.",
+      "de": "Dieselben Seiten als PDF, für Computer oder Handy.",
+      "nl": "Dezelfde bladzijden als PDF, voor computer of telefoon.",
+      "es": "Las mismas páginas en PDF, para un ordenador o un móvil.",
+      "it": "Le stesse pagine in PDF, per computer o telefono.",
+      "pt": "As mesmas páginas em PDF, para um computador ou um telefone.",
+      "pl": "Te same strony w PDF, na komputer lub telefon.",
+      "tr": "Aynı sayfalar PDF olarak, bilgisayar ya da telefon için.",
+      "ru": "Те же страницы в PDF, для компьютера или телефона.",
+      "zh-Hans": "相同页面的 PDF 版，适用于电脑或手机。",
+      "zh-Hant": "相同頁面的 PDF 版，適用於電腦或手機。",
+      "ja": "同じページの PDF です。パソコンやスマホで使えます。",
+      "ko": "같은 지면의 PDF예요. 컴퓨터나 휴대폰에서 볼 수 있어요.",
+      "ar": "الصفحات نفسها في ملف PDF للحاسوب أو الهاتف."
+     },
+     "image": "mushaf-companion-ce9fef8c7d.webp"
+    }
+   ],
+   "release": {
+    "version": "0.9.2",
+    "url": "https://github.com/Mikadolebg/Mushaf-ps4/releases/download/v0.9.2/Mushaf.pkg",
+    "size": 105775104,
+    "sha256": "0bdbd0f6fc96268b08c37705d9692b563c256e6936c3528d386ec27a496dc7de",
+    "notes": "The touch pad answers every time, the search has the keyboard you are used to, and a French translation comes with the app.\n\n**Touch pad.** A finger that you put down, kept there and then slid could stay without effect until you lifted it. This is fixed. A thumb resting on the pad no longer blocks the finger that slides, and the finger now also moves through the lists, the menu and the keyboard.\n\n**Keyboard.** The Arabic letters come in the order of phones or of the alphabet, the others as AZERTY, QWERTY, QWERTZ, A B C or Russian. L2 goes from one alphabet to the other, OPTIONS changes the order.\n\n**Search.** You can now search the words of the translation, in its language, whatever the keyboard. Accents don't matter, words are proposed as you type, and the passage found is highlighted.\n\n**Translation.** The French translation of Nabil Aliouane is in the package. It shows by itself when the app is in French; in another language, choose it in the settings. To add others, see [Translations](https://github.com/Mikadolebg/Mushaf-ps4#translations).\n\nTo install, you need GoldHEN. Download `Mushaf.pkg` and install it with GoldHEN's Package Installer, over the version you have. Your bookmarks and settings stay.\n\nSHA-256: `0bdbd0f6fc96268b08c37705d9692b563c256e6936c3528d386ec27a496dc7de`\n"
+   }
+  },
+  {
+   "id": "rules-of-medinah",
+   "title_id": "RMDN00001",
+   "repo": "Mikadolebg/rules-of-medina-ps4",
+   "name": "Rules of Medinah",
+   "arabic": "القاعدة المدنية",
+   "color": "#58a862",
+   "later": "/user/home/rules-of-medinah/versions",
+   "line": {
+    "en": "Learn to read Arabic: choose a letter, hear it.",
+    "fr": "Apprendre à lire l'arabe : on choisit une lettre, on l'entend.",
+    "de": "Lerne Arabisch lesen: Wähle einen Buchstaben und hör ihn.",
+    "nl": "Leer Arabisch lezen: kies een letter en hoor hem.",
+    "es": "Aprende a leer árabe: elige una letra y escúchala.",
+    "it": "Impara a leggere l'arabo: scegli una lettera e ascoltala.",
+    "pt": "Aprenda a ler árabe: escolha uma letra e ouça.",
+    "pl": "Naucz się czytać po arabsku: wybierz literę i posłuchaj.",
+    "tr": "Arapça okumayı öğren: bir harf seç, sesini duy.",
+    "ru": "Учитесь читать по-арабски: выберите букву и услышьте её.",
+    "zh-Hans": "学习阅读阿拉伯语：选一个字母，听它的读音。",
+    "zh-Hant": "學習閱讀阿拉伯語：選一個字母，聽它的讀音。",
+    "ja": "アラビア語の読み方を学びましょう。文字を選ぶと音が聞けます。",
+    "ko": "아랍어 읽기를 배워요. 글자를 고르면 소리가 들려요.",
+    "ar": "تعلّم قراءة العربية: اختر حرفًا واسمعه."
+   },
+   "about": {
+    "en": "Al-Qaidah Al-Madaniyyah, the reading book for beginners of Sheikh Abd al-Muhsin al-Qasim, imam at the Prophet's Mosque. It starts with the 28 letters, adds the vowels one at a time, then goes on to whole words. You don't need to know any Arabic.",
+    "fr": "Al-Qaidah Al-Madaniyyah, la méthode de lecture pour débutants du cheikh Abd al-Muhsin al-Qasim, imam de la mosquée du Prophète. Elle commence par les 28 lettres, ajoute les voyelles une par une, puis passe aux mots entiers. Pas besoin de connaître l'arabe.",
+    "de": "Al-Qaidah Al-Madaniyyah, das Lesebuch für Anfänger von Scheich Abd al-Muhsin al-Qasim, Imam der Moschee des Propheten. Es beginnt mit den 28 Buchstaben, fügt die Vokale einzeln hinzu und geht dann zu ganzen Wörtern über. Du brauchst keine Arabischkenntnisse.",
+    "nl": "Al-Qaidah Al-Madaniyyah, het leesboek voor beginners van sjeik Abd al-Muhsin al-Qasim, imam van de Moskee van de Profeet. Het begint met de 28 letters, voegt de klinkers een voor een toe en gaat dan verder met hele woorden. Je hoeft geen Arabisch te kennen.",
+    "es": "Al-Qaidah Al-Madaniyyah, el libro de lectura para principiantes del sheij Abd al-Muhsin al-Qasim, imán de la Mezquita del Profeta. Empieza con las 28 letras, añade las vocales una a una y luego pasa a palabras enteras. No hace falta saber nada de árabe.",
+    "it": "Al-Qaidah Al-Madaniyyah, il libro di lettura per principianti dello sceicco Abd al-Muhsin al-Qasim, imam della Moschea del Profeta. Parte dalle 28 lettere, aggiunge le vocali una alla volta, poi passa alle parole intere. Non serve sapere l'arabo.",
+    "pt": "Al-Qaidah Al-Madaniyyah, o livro de leitura para iniciantes do xeique Abd al-Muhsin al-Qasim, imã da Mesquita do Profeta. Começa com as 28 letras, acrescenta as vogais uma a uma e depois passa a palavras inteiras. Não é preciso saber árabe.",
+    "pl": "Al-Qaidah Al-Madaniyyah, elementarz do nauki czytania szejcha Abd al-Muhsina al-Qasima, imama Meczetu Proroka. Zaczyna od 28 liter, dodaje po jednej samogłosce, a potem przechodzi do całych słów. Nie trzeba znać arabskiego.",
+    "tr": "Al-Qaidah Al-Madaniyyah, Mescid-i Nebevi imamı Şeyh Abdulmuhsin el-Kasım'ın yeni başlayanlar için okuma kitabı. 28 harfle başlar, harekeleri birer birer ekler, sonra tam kelimelere geçer. Hiç Arapça bilmen gerekmez.",
+    "ru": "Al-Qaidah Al-Madaniyyah, учебник чтения для начинающих шейха Абдуль-Мухсина аль-Касима, имама Мечети Пророка. Он начинается с 28 букв, добавляет огласовки по одной, а затем переходит к целым словам. Знать арабский не нужно.",
+    "zh-Hans": "Al-Qaidah Al-Madaniyyah 是先知寺伊玛目阿卜杜勒-穆赫辛·卡西姆长老为初学者编写的识读课本。它从 28 个字母开始，逐一加入元音符号，再到完整的单词。完全不懂阿拉伯语也可以学。",
+    "zh-Hant": "Al-Qaidah Al-Madaniyyah 是先知寺伊瑪目阿卜杜勒-穆赫辛·卡西姆長老為初學者編寫的識讀課本。它從 28 個字母開始，逐一加入母音符號，再到完整的單字。完全不懂阿拉伯語也可以學。",
+    "ja": "Al-Qaidah Al-Madaniyyah は、預言者モスクのイマーム、アブドゥルムフスィン・アル＝カースィム師による初心者向けの読み方の本です。28 の文字から始め、母音記号を 1 つずつ加え、単語へと進みます。アラビア語の知識は必要ありません。",
+    "ko": "Al-Qaidah Al-Madaniyyah는 예언자 모스크의 이맘인 셰이크 압둘 무흐신 알까심이 쓴 초보자용 읽기 교재예요. 28개 글자에서 시작해 모음 부호를 하나씩 더한 뒤 온전한 단어로 넘어가요. 아랍어를 전혀 몰라도 돼요.",
+    "ar": "القاعدة المدنية لتعليم القراءة للمبتدئين، تأليف الشيخ عبد المحسن القاسم إمام المسجد النبوي. تبدأ بالحروف الثمانية والعشرين، ثم تضيف الحركات واحدة واحدة، ثم تنتقل إلى الكلمات. ولا يلزمك أن تعرف العربية مسبقًا."
+   },
+   "features": {
+    "en": [
+     "Every letter, syllable and word can be heard",
+     "A pause after each sound, to say it yourself",
+     "A quiz: you hear a sound, you find its box",
+     "The voice slows down without changing its pitch",
+     "Up to four controllers on the same page, for the whole family",
+     "19 editions of the book, 32 languages, no internet needed"
+    ],
+    "fr": [
+     "Chaque lettre, chaque syllabe et chaque mot s'écoute",
+     "Une pause après chaque son, pour le dire soi-même",
+     "Un quiz : on entend un son, on trouve sa case",
+     "La voix ralentit sans changer de hauteur",
+     "Jusqu'à quatre manettes sur la même page, pour toute la famille",
+     "19 éditions du livre, 32 langues, sans Internet"
+    ],
+    "de": [
+     "Jeder Buchstabe, jede Silbe und jedes Wort ist zu hören",
+     "Eine Pause nach jedem Laut, um ihn selbst zu sprechen",
+     "Ein Quiz: Du hörst einen Laut und findest sein Feld",
+     "Die Stimme wird langsamer, ohne ihre Tonhöhe zu ändern",
+     "Bis zu vier Controller auf derselben Seite, für die ganze Familie",
+     "19 Ausgaben des Buches, 32 Sprachen, ohne Internet"
+    ],
+    "nl": [
+     "Elke letter, lettergreep en elk woord is te horen",
+     "Een pauze na elke klank, om hem zelf te zeggen",
+     "Een quiz: je hoort een klank en zoekt het juiste vakje",
+     "De stem gaat langzamer zonder van toonhoogte te veranderen",
+     "Tot vier controllers op dezelfde bladzijde, voor het hele gezin",
+     "19 uitgaven van het boek, 32 talen, geen internet nodig"
+    ],
+    "es": [
+     "Cada letra, sílaba y palabra se puede escuchar",
+     "Una pausa tras cada sonido, para repetirlo tú",
+     "Un juego de preguntas: oyes un sonido y buscas su casilla",
+     "La voz va más despacio sin cambiar de tono",
+     "Hasta cuatro mandos en la misma página, para toda la familia",
+     "19 ediciones del libro, 32 idiomas, sin internet"
+    ],
+    "it": [
+     "Ogni lettera, sillaba e parola si può ascoltare",
+     "Una pausa dopo ogni suono, per ripeterlo",
+     "Un quiz: senti un suono e trovi la sua casella",
+     "La voce rallenta senza cambiare tono",
+     "Fino a quattro controller sulla stessa pagina, per tutta la famiglia",
+     "19 edizioni del libro, 32 lingue, senza internet"
+    ],
+    "pt": [
+     "Cada letra, sílaba e palavra pode ser ouvida",
+     "Uma pausa depois de cada som, para você repetir",
+     "Um quiz: você ouve um som e encontra a sua casa",
+     "A voz fica mais lenta sem mudar de tom",
+     "Até quatro controles na mesma página, para toda a família",
+     "19 edições do livro, 32 idiomas, sem precisar de internet"
+    ],
+    "pl": [
+     "Każdą literę, sylabę i słowo można usłyszeć",
+     "Pauza po każdym dźwięku, żeby powtórzyć samemu",
+     "Quiz: słyszysz dźwięk i szukasz jego pola",
+     "Głos zwalnia bez zmiany wysokości",
+     "Do czterech kontrolerów na jednej stronie, dla całej rodziny",
+     "19 wydań książki, 32 języki, bez internetu"
+    ],
+    "tr": [
+     "Her harf, hece ve kelime dinlenebilir",
+     "Her sesten sonra tekrar etmen için bir ara",
+     "Bilmece: bir ses duyarsın, kutusunu bulursun",
+     "Ses, tonu değişmeden yavaşlar",
+     "Aynı sayfada dört kumandaya kadar, tüm aile için",
+     "Kitabın 19 baskısı, 32 dil, internet gerekmez"
+    ],
+    "ru": [
+     "Каждую букву, слог и слово можно услышать",
+     "Пауза после каждого звука, чтобы повторить самому",
+     "Викторина: вы слышите звук и находите его клетку",
+     "Голос замедляется, не меняя высоты",
+     "До четырёх контроллеров на одной странице, для всей семьи",
+     "19 изданий книги, 32 языка, интернет не нужен"
+    ],
+    "zh-Hans": [
+     "每个字母、音节和单词都能听到读音",
+     "每个读音后有停顿，让你跟读",
+     "测验：听到读音，找出对应的格子",
+     "放慢语速时音调不变",
+     "同一页面最多支持四个手柄，全家一起学",
+     "课本的 19 个版本、32 种语言，无需联网"
+    ],
+    "zh-Hant": [
+     "每個字母、音節和單字都能聽到讀音",
+     "每個讀音後有停頓，讓你跟讀",
+     "測驗：聽到讀音，找出對應的格子",
+     "放慢語速時音調不變",
+     "同一頁面最多支援四個控制器，全家一起學",
+     "課本的 19 個版本、32 種語言，不需網路"
+    ],
+    "ja": [
+     "すべての文字、音節、単語の音が聞けます",
+     "音のあとに間があるので、自分で繰り返せます",
+     "クイズ: 音を聞いて、そのマスを見つけます",
+     "声の高さを変えずに、ゆっくり再生できます",
+     "同じページで最大 4 台のコントローラーを使え、家族みんなで学べます",
+     "本の 19 の版、32 の言語、ネット不要"
+    ],
+    "ko": [
+     "모든 글자, 음절, 단어를 들을 수 있어요",
+     "소리마다 따라 할 수 있게 잠깐 멈춰요",
+     "퀴즈: 소리를 듣고 해당 칸을 찾아요",
+     "음높이는 그대로 두고 목소리를 느리게 해요",
+     "한 화면에서 컨트롤러 네 개까지, 온 가족이 함께",
+     "교재 판본 19개, 언어 32개, 인터넷 불필요"
+    ],
+    "ar": [
+     "كل حرف ومقطع وكلمة مسموع",
+     "وقفة بعد كل صوت لتردده بنفسك",
+     "اختبار: تسمع صوتًا فتجد خانته",
+     "يبطئ الصوت دون أن تتغير نبرته",
+     "حتى أربع أذرع تحكم على الصفحة نفسها، للعائلة كلها",
+     "19 طبعة من الكتاب و32 لغة، دون إنترنت"
+    ]
+   },
+   "icon": "rules-of-medinah-icon-17eec822c8.webp",
+   "screens": [
+    {
+     "image": "rules-of-medinah-page-e757f3289e.webp",
+     "says": {
+      "en": "A letter is chosen, and heard",
+      "fr": "Une lettre est choisie, et entendue",
+      "de": "Ein Buchstabe wird gewählt und gehört",
+      "nl": "Een letter is gekozen en klinkt",
+      "es": "Una letra elegida y escuchada",
+      "it": "Una lettera scelta e ascoltata",
+      "pt": "Uma letra escolhida e ouvida",
+      "pl": "Litera wybrana i usłyszana",
+      "tr": "Bir harf seçildi ve okunuyor",
+      "ru": "Буква выбрана и звучит",
+      "zh-Hans": "选中一个字母并播放读音",
+      "zh-Hant": "選取一個字母並播放讀音",
+      "ja": "文字を選んで音を聞いているところ",
+      "ko": "글자를 골라 듣는 화면",
+      "ar": "حرف مختار ومسموع"
+     }
+    },
+    {
+     "image": "rules-of-medinah-repeat-85915b4b79.webp",
+     "says": {
+      "en": "The pause to repeat, in pink",
+      "fr": "La pause pour répéter, en rose",
+      "de": "Die Pause zum Nachsprechen, in Rosa",
+      "nl": "De pauze om na te zeggen, in roze",
+      "es": "La pausa para repetir, en rosa",
+      "it": "La pausa per ripetere, in rosa",
+      "pt": "A pausa para repetir, em rosa",
+      "pl": "Pauza na powtórzenie, na różowo",
+      "tr": "Tekrar arası, pembe renkte",
+      "ru": "Пауза для повтора, розовым",
+      "zh-Hans": "跟读停顿，以粉色标示",
+      "zh-Hant": "跟讀停頓，以粉紅色標示",
+      "ja": "繰り返すための間はピンクで表示",
+      "ko": "따라 하는 시간은 분홍색으로",
+      "ar": "وقفة الترديد باللون الوردي"
+     }
+    },
+    {
+     "image": "rules-of-medinah-quiz-dbeb191f12.webp",
+     "says": {
+      "en": "The quiz",
+      "fr": "Le quiz",
+      "de": "Das Quiz",
+      "nl": "De quiz",
+      "es": "El juego de preguntas",
+      "it": "Il quiz",
+      "pt": "O quiz",
+      "pl": "Quiz",
+      "tr": "Bilmece",
+      "ru": "Викторина",
+      "zh-Hans": "测验",
+      "zh-Hant": "測驗",
+      "ja": "クイズ",
+      "ko": "퀴즈",
+      "ar": "الاختبار"
+     }
+    },
+    {
+     "image": "rules-of-medinah-explanations-cc1d07b5cb.webp",
+     "says": {
+      "en": "The explanations of the book",
+      "fr": "Les explications du livre",
+      "de": "Die Erklärungen des Buches",
+      "nl": "De uitleg van het boek",
+      "es": "Las explicaciones del libro",
+      "it": "Le spiegazioni del libro",
+      "pt": "As explicações do livro",
+      "pl": "Objaśnienia z książki",
+      "tr": "Kitabın açıklamaları",
+      "ru": "Пояснения из книги",
+      "zh-Hans": "课本中的讲解",
+      "zh-Hant": "課本中的講解",
+      "ja": "本の解説",
+      "ko": "교재의 설명",
+      "ar": "شروح الكتاب"
+     }
+    },
+    {
+     "image": "rules-of-medinah-contents-419bb21eb8.webp",
+     "says": {
+      "en": "The contents, and what you have learnt",
+      "fr": "Le sommaire, et ce que vous avez appris",
+      "de": "Der Inhalt und was du gelernt hast",
+      "nl": "De inhoud, en wat je hebt geleerd",
+      "es": "El índice y lo que has aprendido",
+      "it": "L'indice e quello che hai imparato",
+      "pt": "O índice e o que você aprendeu",
+      "pl": "Spis treści i to, czego już się nauczono",
+      "tr": "İçindekiler ve öğrendiklerin",
+      "ru": "Содержание и то, что вы выучили",
+      "zh-Hans": "目录以及你已学过的内容",
+      "zh-Hant": "目錄以及你已學過的內容",
+      "ja": "目次と、学んだところ",
+      "ko": "목차와 배운 내용",
+      "ar": "الفهرس وما تعلمته"
+     }
+    },
+    {
+     "image": "rules-of-medinah-languages-aa6c2d0c06.webp",
+     "says": {
+      "en": "The 32 languages",
+      "fr": "Les 32 langues",
+      "de": "Die 32 Sprachen",
+      "nl": "De 32 talen",
+      "es": "Los 32 idiomas",
+      "it": "Le 32 lingue",
+      "pt": "Os 32 idiomas",
+      "pl": "32 języki",
+      "tr": "32 dil",
+      "ru": "32 языка",
+      "zh-Hans": "32 种语言",
+      "zh-Hant": "32 種語言",
+      "ja": "32 の言語",
+      "ko": "32개 언어",
+      "ar": "اللغات الـ32"
+     }
+    }
+   ],
+   "companions": [
+    {
+     "name": "Rules of Medina",
+     "kind": "android",
+     "url": "https://github.com/Mikadolebg/rules-of-medina-app/releases/latest",
+     "says": {
+      "en": "The same book on an Android phone.",
+      "fr": "Le même livre sur un téléphone Android.",
+      "de": "Dasselbe Buch auf einem Android-Handy.",
+      "nl": "Hetzelfde boek op een Android-telefoon.",
+      "es": "El mismo libro en un móvil Android.",
+      "it": "Lo stesso libro su un telefono Android.",
+      "pt": "O mesmo livro num telefone Android.",
+      "pl": "Ta sama książka na telefonie z systemem Android.",
+      "tr": "Aynı kitap bir Android telefonda.",
+      "ru": "Та же книга на телефоне Android.",
+      "zh-Hans": "同一本课本，在 Android 手机上使用。",
+      "zh-Hant": "同一本課本，在 Android 手機上使用。",
+      "ja": "同じ本を Android のスマホで。",
+      "ko": "같은 교재를 Android 휴대폰에서.",
+      "ar": "الكتاب نفسه على هاتف أندرويد."
+     },
+     "image": "rules-of-medinah-companion-9c2818ee0c.webp"
+    },
+    {
+     "name": "Rules of Medina",
+     "kind": "web",
+     "url": "https://mikadolebg.github.io/rules-of-medina-website/",
+     "says": {
+      "en": "The same book in a browser, with nothing to install.",
+      "fr": "Le même livre dans un navigateur, sans rien installer.",
+      "de": "Dasselbe Buch im Browser, ohne etwas zu installieren.",
+      "nl": "Hetzelfde boek in een browser, zonder iets te installeren.",
+      "es": "El mismo libro en un navegador, sin instalar nada.",
+      "it": "Lo stesso libro in un browser, senza installare nulla.",
+      "pt": "O mesmo livro num navegador, sem instalar nada.",
+      "pl": "Ta sama książka w przeglądarce, bez instalowania czegokolwiek.",
+      "tr": "Aynı kitap tarayıcıda, hiçbir şey yüklemeden.",
+      "ru": "Та же книга в браузере, ничего не нужно устанавливать.",
+      "zh-Hans": "同一本课本，在浏览器中打开，无需安装。",
+      "zh-Hant": "同一本課本，在瀏覽器中開啟，不需安裝。",
+      "ja": "同じ本をブラウザで。インストールは不要です。",
+      "ko": "같은 교재를 브라우저에서, 설치 없이.",
+      "ar": "الكتاب نفسه في المتصفح دون تثبيت أي شيء."
+     },
+     "image": "rules-of-medinah-companion-web-7a325039b1.webp"
+    }
+   ],
+   "release": {
+    "version": "0.9.1",
+    "url": "https://github.com/Mikadolebg/rules-of-medina-ps4/releases/download/v0.9.1/Rules-of-Medinah.pkg",
+    "size": 130940928,
+    "sha256": "47a23ba0f4593044da93d532b815fb50b26ee3f3372941b842cba924a806319e",
+    "notes": "The first public version of Rules of Medinah on the PS4: *Al-Qaidah Al-Madaniyyah*, the reading book for beginners by Sheikh Abd al-Muhsin al-Qasim, read letter by letter with a controller.\n\n**Every page, every recording.** Choose a letter and press ✕ to hear it. Keep ✕ down and the reading goes on to the end of the page. Nothing needs the internet.\n\n**To learn.** The app can wait after each sound so that you repeat it, read more slowly without changing the voice, and ask you to find the letter you hear.\n\n**Together.** Up to four controllers move on the same page.\n\n**Languages.** 32 for the menus, 19 editions of the book. The menus were translated by AI, and most of them haven't been checked by a native speaker.\n\nThis version hasn't been tried on a console yet. The one before, 0.9.0, has: it starts, and the sound works. If something goes wrong, please open an issue.\n\nTo install, you need GoldHEN. Download `Rules-of-Medinah.pkg` (131 MB) and install it with GoldHEN's Package Installer, or let [Halal Station](https://github.com/Mikadolebg/Halal-Station-ps4) do it. The two other files are for the updates inside the app.\n\nSHA-256: `47a23ba0f4593044da93d532b815fb50b26ee3f3372941b842cba924a806319e`\n"
+   }
+  }
+ ]
+}

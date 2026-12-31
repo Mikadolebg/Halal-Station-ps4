@@ -1,0 +1,25 @@
+{
+  "line": "Leia o Alcorão nas páginas de um mushaf impresso.",
+  "about": "As 604 páginas do Alcorão com tajwid da Dar Al-Maarifah, redesenhadas em contornos: ficam nítidas desde duas páginas inteiras até seis linhas em toda a televisão. Está tudo no app, por isso a leitura nunca precisa de internet.",
+  "features": [
+    "604 páginas com as cores do tajwid, nítidas em qualquer tamanho",
+    "As páginas seguem o seu dedo no touchpad",
+    "Página impressa, pergaminho e noite",
+    "Esconda as palavras e traga-as de volta uma a uma, para memorizar",
+    "Marcadores e uma khatmah que conta as páginas lidas",
+    "Pesquisa no Alcorão ou numa tradução"
+  ],
+  "screens": {
+    "pages": "Duas páginas lado a lado, como no livro",
+    "enlarged": "Ampliado, em pergaminho",
+    "night": "À noite",
+    "verse": "Um versículo e a sua tradução",
+    "memorise": "As palavras voltam uma a uma",
+    "surahs": "As suras, com a página para onde você vai",
+    "khatmah": "Uma khatmah em quantos dias você quiser",
+    "search": "A pesquisa mostra a própria linha impressa"
+  },
+  "companions": {
+    "pdf": "As mesmas páginas em PDF, para um computador ou um telefone."
+  }
+}

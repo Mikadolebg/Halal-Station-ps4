@@ -1,0 +1,25 @@
+{
+  "line": "Leggi il Corano sulle pagine di un mushaf stampato.",
+  "about": "Le 604 pagine del Corano con tajwid di Dar Al-Maarifah, ridisegnate a tracciati: restano nitide da due pagine intere fino a sei righe su tutto il televisore. È tutto nell'app, quindi per leggere non serve mai internet.",
+  "features": [
+    "604 pagine con i colori del tajwid, nitide a ogni grandezza",
+    "Le pagine seguono il dito sul touch pad",
+    "Pagina stampata, pergamena e notte",
+    "Nascondi le parole e falle tornare una alla volta, per memorizzare",
+    "Segnalibri, e una khatma che conta le pagine lette",
+    "Cerca nel Corano o in una traduzione"
+  ],
+  "screens": {
+    "pages": "Due pagine affiancate, come nel libro",
+    "enlarged": "Ingrandito, su pergamena",
+    "night": "Di notte",
+    "verse": "Un versetto e la sua traduzione",
+    "memorise": "Le parole tornano una alla volta",
+    "surahs": "Le sure, con la pagina dove stai andando",
+    "khatmah": "Una khatma in quanti giorni vuoi",
+    "search": "La ricerca mostra la riga stampata stessa"
+  },
+  "companions": {
+    "pdf": "Le stesse pagine in PDF, per computer o telefono."
+  }
+}

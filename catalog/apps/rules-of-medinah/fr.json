@@ -1,0 +1,24 @@
+{
+  "line": "Apprendre à lire l'arabe : on choisit une lettre, on l'entend.",
+  "about": "Al-Qaidah Al-Madaniyyah, la méthode de lecture pour débutants du cheikh Abd al-Muhsin al-Qasim, imam de la mosquée du Prophète. Elle commence par les 28 lettres, ajoute les voyelles une par une, puis passe aux mots entiers. Pas besoin de connaître l'arabe.",
+  "features": [
+    "Chaque lettre, chaque syllabe et chaque mot s'écoute",
+    "Une pause après chaque son, pour le dire soi-même",
+    "Un quiz : on entend un son, on trouve sa case",
+    "La voix ralentit sans changer de hauteur",
+    "Jusqu'à quatre manettes sur la même page, pour toute la famille",
+    "19 éditions du livre, 32 langues, sans Internet"
+  ],
+  "screens": {
+    "page": "Une lettre est choisie, et entendue",
+    "repeat": "La pause pour répéter, en rose",
+    "quiz": "Le quiz",
+    "explanations": "Les explications du livre",
+    "contents": "Le sommaire, et ce que vous avez appris",
+    "languages": "Les 32 langues"
+  },
+  "companions": {
+    "android": "Le même livre sur un téléphone Android.",
+    "web": "Le même livre dans un navigateur, sans rien installer."
+  }
+}

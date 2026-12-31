@@ -1,0 +1,23 @@
+{
+  "line": "Ouça o Alcorão. Ele continua quando você fecha o app.",
+  "about": "389 recitações de fontes que existem há anos. Ouça uma sura pela internet ou transfira-a e saia do app: ela continua tocando, mesmo com outra coisa aberta no console.",
+  "features": [
+    "389 recitações em 19 riwayat, entre elas Hafs e Warsh",
+    "Pela internet, ou transfira uma sura ou um recitador inteiro para ouvir offline",
+    "Cada sura continua de onde você parou, recitador por recitador",
+    "Tocar, pausar e avançar pelo menu rápido",
+    "Controle remoto por um telefone ou um navegador",
+    "Quatro temas, 15 idiomas"
+  ],
+  "screens": {
+    "surahs": "As 114 suras, e a que está tocando",
+    "reciters": "Os recitadores, os seus favoritos primeiro",
+    "recent": "O que você ouviu por último",
+    "emerald": "O tema Esmeralda",
+    "night": "O tema Noite",
+    "sand": "O tema Areia"
+  },
+  "companions": {
+    "companion": "O controle remoto no seu telefone. Ele encontra o console sozinho."
+  }
+}

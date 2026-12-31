@@ -1,0 +1,23 @@
+{
+  "line": "Luister naar de Koran. Hij speelt door als je de app sluit.",
+  "about": "389 recitaties uit bronnen die al jaren bestaan. Stream een soera of download haar en verlaat dan de app: ze speelt door, ook als er iets anders op de console draait.",
+  "features": [
+    "389 recitaties in 19 riwayat, waaronder Hafs en Warsh",
+    "Streamen, of een soera of een hele reciteerder downloaden om offline te luisteren",
+    "Elke soera gaat verder waar je stopte, per reciteerder",
+    "Afspelen, pauzeren en overslaan vanuit het snelmenu",
+    "Afstandsbediening via telefoon of browser",
+    "Vier thema's, 15 talen"
+  ],
+  "screens": {
+    "surahs": "De 114 soera's, en die nu speelt",
+    "reciters": "De reciteerders, je favorieten eerst",
+    "recent": "Wat je het laatst hebt beluisterd",
+    "emerald": "Het thema Smaragd",
+    "night": "Het thema Nacht",
+    "sand": "Het thema Zand"
+  },
+  "companions": {
+    "companion": "De afstandsbediening op je telefoon. Die vindt de console vanzelf."
+  }
+}

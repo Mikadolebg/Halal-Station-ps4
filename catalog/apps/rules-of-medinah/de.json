@@ -1,0 +1,24 @@
+{
+  "line": "Lerne Arabisch lesen: Wähle einen Buchstaben und hör ihn.",
+  "about": "Al-Qaidah Al-Madaniyyah, das Lesebuch für Anfänger von Scheich Abd al-Muhsin al-Qasim, Imam der Moschee des Propheten. Es beginnt mit den 28 Buchstaben, fügt die Vokale einzeln hinzu und geht dann zu ganzen Wörtern über. Du brauchst keine Arabischkenntnisse.",
+  "features": [
+    "Jeder Buchstabe, jede Silbe und jedes Wort ist zu hören",
+    "Eine Pause nach jedem Laut, um ihn selbst zu sprechen",
+    "Ein Quiz: Du hörst einen Laut und findest sein Feld",
+    "Die Stimme wird langsamer, ohne ihre Tonhöhe zu ändern",
+    "Bis zu vier Controller auf derselben Seite, für die ganze Familie",
+    "19 Ausgaben des Buches, 32 Sprachen, ohne Internet"
+  ],
+  "screens": {
+    "page": "Ein Buchstabe wird gewählt und gehört",
+    "repeat": "Die Pause zum Nachsprechen, in Rosa",
+    "quiz": "Das Quiz",
+    "explanations": "Die Erklärungen des Buches",
+    "contents": "Der Inhalt und was du gelernt hast",
+    "languages": "Die 32 Sprachen"
+  },
+  "companions": {
+    "android": "Dasselbe Buch auf einem Android-Handy.",
+    "web": "Dasselbe Buch im Browser, ohne etwas zu installieren."
+  }
+}

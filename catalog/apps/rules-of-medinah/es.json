@@ -1,0 +1,24 @@
+{
+  "line": "Aprende a leer árabe: elige una letra y escúchala.",
+  "about": "Al-Qaidah Al-Madaniyyah, el libro de lectura para principiantes del sheij Abd al-Muhsin al-Qasim, imán de la Mezquita del Profeta. Empieza con las 28 letras, añade las vocales una a una y luego pasa a palabras enteras. No hace falta saber nada de árabe.",
+  "features": [
+    "Cada letra, sílaba y palabra se puede escuchar",
+    "Una pausa tras cada sonido, para repetirlo tú",
+    "Un juego de preguntas: oyes un sonido y buscas su casilla",
+    "La voz va más despacio sin cambiar de tono",
+    "Hasta cuatro mandos en la misma página, para toda la familia",
+    "19 ediciones del libro, 32 idiomas, sin internet"
+  ],
+  "screens": {
+    "page": "Una letra elegida y escuchada",
+    "repeat": "La pausa para repetir, en rosa",
+    "quiz": "El juego de preguntas",
+    "explanations": "Las explicaciones del libro",
+    "contents": "El índice y lo que has aprendido",
+    "languages": "Los 32 idiomas"
+  },
+  "companions": {
+    "android": "El mismo libro en un móvil Android.",
+    "web": "El mismo libro en un navegador, sin instalar nada."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "line": "Kur'an-ı Kerim dinle. Uygulamayı kapatsan da devam eder.",
+  "about": "Yıllardır yayında olan kaynaklardan 389 tilavet. Bir sureyi dinle ya da indir, sonra uygulamadan çık: konsolda başka bir şey çalışsa bile çalmaya devam eder.",
+  "features": [
+    "Hafs ve Warsh dahil 19 rivayette 389 tilavet",
+    "Anında dinle ya da çevrimdışı için bir sureyi veya bir kârinin tümünü indir",
+    "Her sure, her kâri için kaldığın yerden devam eder",
+    "Hızlı menüden oynat, duraklat ve atla",
+    "Telefondan ya da tarayıcıdan uzaktan kumanda",
+    "Dört tema, 15 dil"
+  ],
+  "screens": {
+    "surahs": "114 sure ve çalmakta olan",
+    "reciters": "Kâriler, favorilerin en başta",
+    "recent": "En son dinlediklerin",
+    "emerald": "Zümrüt teması",
+    "night": "Gece teması",
+    "sand": "Kum teması"
+  },
+  "companions": {
+    "companion": "Telefonundaki uzaktan kumanda. Konsolu kendisi bulur."
+  }
+}

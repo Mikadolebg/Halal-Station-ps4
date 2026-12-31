@@ -1,0 +1,25 @@
+{
+  "line": "Read the Quran on the pages of a printed mushaf.",
+  "about": "The 604 pages of the Tajweed Quran of Dar Al-Maarifah, redrawn as outlines: they stay sharp from two whole pages down to six lines across the television. Everything is in the app, so it never needs the internet to read.",
+  "features": [
+    "604 pages with their tajweed colours, sharp at any size",
+    "The pages follow your finger on the touch pad",
+    "Printed page, parchment and night",
+    "Hide the words and get them back one by one, to memorise",
+    "Bookmarks, and a khatmah that counts the pages you read",
+    "Search in the Quran or in a translation"
+  ],
+  "screens": {
+    "pages": "Two pages side by side, as in the book",
+    "enlarged": "Enlarged, on parchment",
+    "night": "At night",
+    "verse": "A verse and its translation",
+    "memorise": "The words come back one by one",
+    "surahs": "The surahs, with the page you are heading for",
+    "khatmah": "A khatmah in as many days as you like",
+    "search": "Search shows the printed line itself"
+  },
+  "companions": {
+    "pdf": "The same pages in a PDF, for a computer or a phone."
+  }
+}

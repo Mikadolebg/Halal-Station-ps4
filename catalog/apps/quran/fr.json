@@ -1,0 +1,23 @@
+{
+  "line": "Écouter le Coran. Il continue quand on ferme l'application.",
+  "about": "389 récitations, prises à des sources établies depuis des années. Écoutez une sourate en direct ou téléchargez-la, puis quittez l'application : la récitation continue, même avec autre chose de lancé sur la console.",
+  "features": [
+    "389 récitations dans 19 lectures, dont Hafs et Warsh",
+    "En direct, ou téléchargées pour écouter sans Internet, une sourate ou tout un récitateur",
+    "Chaque sourate reprend où vous l'aviez laissée, pour chaque récitateur",
+    "Lecture, pause et sourate suivante depuis le menu rapide",
+    "Télécommande depuis un téléphone ou un navigateur",
+    "Quatre thèmes, 15 langues"
+  ],
+  "screens": {
+    "surahs": "Les 114 sourates, et celle qui est récitée",
+    "reciters": "Les récitateurs, vos favoris en premier",
+    "recent": "Vos dernières écoutes",
+    "emerald": "Le thème Émeraude",
+    "night": "Le thème Nuit",
+    "sand": "Le thème Sable"
+  },
+  "companions": {
+    "companion": "La télécommande sur votre téléphone. Elle trouve la console toute seule."
+  }
+}

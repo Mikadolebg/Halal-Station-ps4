@@ -1,0 +1,24 @@
+{
+  "line": "Learn to read Arabic: choose a letter, hear it.",
+  "about": "Al-Qaidah Al-Madaniyyah, the reading book for beginners of Sheikh Abd al-Muhsin al-Qasim, imam at the Prophet's Mosque. It starts with the 28 letters, adds the vowels one at a time, then goes on to whole words. You don't need to know any Arabic.",
+  "features": [
+    "Every letter, syllable and word can be heard",
+    "A pause after each sound, to say it yourself",
+    "A quiz: you hear a sound, you find its box",
+    "The voice slows down without changing its pitch",
+    "Up to four controllers on the same page, for the whole family",
+    "19 editions of the book, 32 languages, no internet needed"
+  ],
+  "screens": {
+    "page": "A letter is chosen, and heard",
+    "repeat": "The pause to repeat, in pink",
+    "quiz": "The quiz",
+    "explanations": "The explanations of the book",
+    "contents": "The contents, and what you have learnt",
+    "languages": "The 32 languages"
+  },
+  "companions": {
+    "android": "The same book on an Android phone.",
+    "web": "The same book in a browser, with nothing to install."
+  }
+}

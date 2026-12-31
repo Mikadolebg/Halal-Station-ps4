@@ -1,0 +1,23 @@
+{
+  "line": "Hör den Koran. Er läuft weiter, wenn du die App schließt.",
+  "about": "389 Rezitationen aus Quellen, die es seit Jahren gibt. Streame eine Sure oder lade sie herunter und verlass dann die App: Sie läuft weiter, auch wenn auf der Konsole etwas anderes läuft.",
+  "features": [
+    "389 Rezitationen in 19 Riwayat, darunter Hafs und Warsh",
+    "Streamen, oder eine Sure oder einen ganzen Rezitator zum Offline-Hören laden",
+    "Jede Sure geht dort weiter, wo du aufgehört hast, für jeden Rezitator",
+    "Abspielen, Pause und Überspringen im Schnellmenü",
+    "Fernbedienung vom Handy oder Browser aus",
+    "Vier Designs, 15 Sprachen"
+  ],
+  "screens": {
+    "surahs": "Die 114 Suren und die, die gerade läuft",
+    "reciters": "Die Rezitatoren, deine Favoriten zuerst",
+    "recent": "Was du zuletzt gehört hast",
+    "emerald": "Das Design Smaragd",
+    "night": "Das Design Nacht",
+    "sand": "Das Design Sand"
+  },
+  "companions": {
+    "companion": "Die Fernbedienung auf deinem Handy. Sie findet die Konsole von selbst."
+  }
+}

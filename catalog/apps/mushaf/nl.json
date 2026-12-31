@@ -1,0 +1,25 @@
+{
+  "line": "Lees de Koran op de bladzijden van een gedrukte mushaf.",
+  "about": "De 604 bladzijden van de tadjwied-Koran van Dar Al-Maarifah, opnieuw getekend als contouren: ze blijven scherp, van twee hele bladzijden tot zes regels over de hele televisie. Alles zit in de app, dus lezen kan altijd zonder internet.",
+  "features": [
+    "604 bladzijden met tadjwiedkleuren, scherp op elk formaat",
+    "De bladzijden volgen je vinger op het touchpad",
+    "Gedrukte bladzijde, perkament en nacht",
+    "Verberg de woorden en haal ze een voor een terug, om te memoriseren",
+    "Bladwijzers, en een khatma die je gelezen bladzijden telt",
+    "Zoeken in de Koran of in een vertaling"
+  ],
+  "screens": {
+    "pages": "Twee bladzijden naast elkaar, zoals in het boek",
+    "enlarged": "Vergroot, op perkament",
+    "night": "'s Nachts",
+    "verse": "Een vers en zijn vertaling",
+    "memorise": "De woorden komen een voor een terug",
+    "surahs": "De soera's, met de bladzijde waar je heen gaat",
+    "khatmah": "Een khatma in zoveel dagen als je wilt",
+    "search": "Zoeken toont de gedrukte regel zelf"
+  },
+  "companions": {
+    "pdf": "Dezelfde bladzijden als PDF, voor computer of telefoon."
+  }
+}

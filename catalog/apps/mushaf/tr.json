@@ -1,0 +1,25 @@
+{
+  "line": "Kur'an-ı Kerim'i basılı mushaf sayfalarından oku.",
+  "about": "Dar Al-Maarifah'ın tecvidli Kur'an-ı Kerim'inin 604 sayfası çizgilerle yeniden çizildi: tam iki sayfadan ekranı kaplayan altı satıra kadar net kalır. Her şey uygulamanın içinde, okumak için internet hiç gerekmez.",
+  "features": [
+    "Tecvid renkleriyle 604 sayfa, her boyutta net",
+    "Sayfalar dokunmatik yüzeyde parmağını izler",
+    "Basılı sayfa, parşömen ve gece",
+    "Ezber için kelimeleri gizle ve tek tek geri getir",
+    "Yer imleri ve okuduğun sayfaları sayan bir hatim",
+    "Kur'an-ı Kerim'de ya da bir mealde arama"
+  ],
+  "screens": {
+    "pages": "Kitaptaki gibi yan yana iki sayfa",
+    "enlarged": "Büyütülmüş, parşömen üzerinde",
+    "night": "Gece görünümü",
+    "verse": "Bir ayet ve meali",
+    "memorise": "Kelimeler tek tek geri gelir",
+    "surahs": "Sureler ve gideceğin sayfa",
+    "khatmah": "Dilediğin kadar günde bir hatim",
+    "search": "Arama, basılı satırın kendisini gösterir"
+  },
+  "companions": {
+    "pdf": "Aynı sayfalar PDF olarak, bilgisayar ya da telefon için."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "line": "Escucha el Corán. Sigue sonando cuando cierras la app.",
+  "about": "389 recitaciones de fuentes que llevan años en pie. Escucha una sura en directo o descárgala y sal de la app: sigue sonando, aunque haya otra cosa abierta en la consola.",
+  "features": [
+    "389 recitaciones en 19 riwayat, entre ellas Hafs y Warsh",
+    "En directo, o descarga una sura o un recitador entero para escuchar sin conexión",
+    "Cada sura sigue donde la dejaste, recitador por recitador",
+    "Reproducir, pausar y saltar desde el menú rápido",
+    "Control remoto desde un móvil o un navegador",
+    "Cuatro temas, 15 idiomas"
+  ],
+  "screens": {
+    "surahs": "Las 114 suras, y la que está sonando",
+    "reciters": "Los recitadores, tus favoritos primero",
+    "recent": "Lo último que escuchaste",
+    "emerald": "El tema Esmeralda",
+    "night": "El tema Noche",
+    "sand": "El tema Arena"
+  },
+  "companions": {
+    "companion": "El control remoto en tu móvil. Encuentra la consola solo."
+  }
+}

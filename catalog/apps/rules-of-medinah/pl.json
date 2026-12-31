@@ -1,0 +1,24 @@
+{
+  "line": "Naucz się czytać po arabsku: wybierz literę i posłuchaj.",
+  "about": "Al-Qaidah Al-Madaniyyah, elementarz do nauki czytania szejcha Abd al-Muhsina al-Qasima, imama Meczetu Proroka. Zaczyna od 28 liter, dodaje po jednej samogłosce, a potem przechodzi do całych słów. Nie trzeba znać arabskiego.",
+  "features": [
+    "Każdą literę, sylabę i słowo można usłyszeć",
+    "Pauza po każdym dźwięku, żeby powtórzyć samemu",
+    "Quiz: słyszysz dźwięk i szukasz jego pola",
+    "Głos zwalnia bez zmiany wysokości",
+    "Do czterech kontrolerów na jednej stronie, dla całej rodziny",
+    "19 wydań książki, 32 języki, bez internetu"
+  ],
+  "screens": {
+    "page": "Litera wybrana i usłyszana",
+    "repeat": "Pauza na powtórzenie, na różowo",
+    "quiz": "Quiz",
+    "explanations": "Objaśnienia z książki",
+    "contents": "Spis treści i to, czego już się nauczono",
+    "languages": "32 języki"
+  },
+  "companions": {
+    "android": "Ta sama książka na telefonie z systemem Android.",
+    "web": "Ta sama książka w przeglądarce, bez instalowania czegokolwiek."
+  }
+}
